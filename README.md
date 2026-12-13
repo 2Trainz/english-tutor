@@ -78,16 +78,19 @@ the predictions made before each answer, and a check of how well they held (Brie
 `CORE.md` for how the record and the estimate work, and `AGENT.md` for how the cloud model writes
 briefs and reads results.
 
-## Not checked yet
+## Checked, and not checked yet
 
-Everything above was run end to end in the cloud (Linux), with a simulated learner and a scripted
-browser. These parts have **not been run on Windows** yet:
+Run end to end in the cloud (Linux) with a simulated learner and a scripted browser. On Windows
+(Dec 13): `tools\check.py` passes, the server starts, `/api/health` finds the Japanese tutor's
+listener on 7221, and the Windows voice returns a real wav.
 
-- the Windows voice (`tools\tts_render.ps1`); until it works, the browser's voice is used
+Not run on Windows yet:
+
 - recording from the microphone in Chrome and sending it to the listener
-- sharing the Japanese tutor's listener on 7221 (same API, but its answer for English hasn't been seen)
+- an English answer from the shared listener on 7221 (it answers health; a recording hasn't been sent)
 - starting this program's own `hear.py` on 7231
 - `Start English Tutor.cmd`
+- the pages in Chrome
 
 The Japanese meanings in the word bank come from a dictionary plus 387 hand fixes; they haven't been
 checked by a native speaker. The same goes for the Japanese in the questions and sentences.

@@ -5,7 +5,7 @@ data/learners/<learner>/<lang>/picture/. A wrong row is never edited: correct_ev
 appends a row that corrects it, and that row must name its basis (the learner's words, data, or an undo).
 Nothing about any one learner belongs in this file.
 """
-import json, os, time, random, math
+import json, os, sys, time, random, math
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SKILLS = ("read", "hear", "say", "write")
@@ -244,6 +244,8 @@ if __name__ == "__main__":
     ap.add_argument("--session")
     ap.add_argument("--item")
     a = ap.parse_args()
+    # A pipe on Windows uses cp1252: escape what it can't show (\uXXXX stays valid JSON), don't crash.
+    sys.stdout.reconfigure(errors="backslashreplace")
     dd = pdir(a.learner, "en")
     if a.task == "summary":
         print(json.dumps(summary(dd), ensure_ascii=False, indent=1))

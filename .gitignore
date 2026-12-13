@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/learners/
+data/tts/
+data/texts/
+data/hear.err.log
+tutor.log

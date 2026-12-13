@@ -1,0 +1,164 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>マップ · 英語チューター</title>
+<link rel="stylesheet" href="/static/style.css"><script src="/static/common.js"></script></head>
+<body><header><a href="/">ホーム</a><a class="on" href="/probe">マップ</a><span class="sp"></span><span id="clock" class="mute small"></span></header>
+<main id="m"><div class="card">読み込み中…</div></main>
+<script>
+const M = document.getElementById('m');
+let B = null, PI = 0, used = [], item = null, t0 = 0, replays = 0, paused = false, pauseStart = 0, pausedMs = 0,
+    partStart = 0, sitStart = 0, answered = false, heardText = null, busy = false;
+const params = new URLSearchParams(location.search);
+
+function minutesIn() { return (Date.now() - partStart - pausedMs) / 60000; }
+setInterval(() => {
+  if (!B || !partStart) return;
+  const p = B.parts[PI]; if (!p) return;
+  const left = Math.max(0, (p.minutes || 8) - (paused ? (pauseStart - partStart - pausedMs) / 60000 : minutesIn()));
+  document.getElementById('clock').textContent = (paused ? '一時停止中 · ' : '') + 'のこり ' + left.toFixed(1) + ' 分';
+}, 500);
+
+async function start() {
+  const r = await api('/api/probe/briefs', {});
+  const h = await api('/api/health');
+  B = params.get('brief') ? r.briefs.find(b => b.id === params.get('brief')) : r.pending[0];
+  if (!B) { M.innerHTML = '<div class="card"><h1>いま待っているマップはありません</h1><p class="mute">Claude が次のマップを書いたら、ここに出ます。</p><a href="/">ホームへ</a></div>'; return; }
+  const hear = h.hear && h.hear.ready ? '<span class="ok">マイクの聞き取り：準備OK</span>' + (h.hear.shared ? '（日本語チューターのものを共有）' : '')
+    : '<span class="warn">マイクの聞き取り：まだ準備中（話すパートでは T で入力もできます）</span>';
+  M.innerHTML = `<div class="card"><h1>${esc(B.title)}</h1><p>${esc(B.note || '')}</p>
+    <ol>${B.parts.map(p => `<li>${esc(p.label || p.format)} · <span class="mute">約${p.minutes || 8}分</span></li>`).join('')}</ol>
+    <p class="small">${hear}</p><button class="main" id="go">はじめる ›</button> <span class="keys"><kbd>Enter</kbd></span></div>`;
+  document.getElementById('go').onclick = () => beginPart(0);
+  onKey = e => { if (e.key === 'Enter') beginPart(0); };
+  sitStart = Date.now();
+}
+
+function beginPart(i) {
+  onKey = null; PI = i; used = []; partStart = Date.now(); pausedMs = 0;
+  if (PI >= B.parts.length) return finish(false);
+  next();
+}
+
+async function next() {
+  const p = B.parts[PI];
+  if (minutesIn() >= (p.minutes || 8)) return partDone();
+  const q = await api('/api/probe/next', {brief: B.id, part: PI, used});
+  if (q.done) return partDone();
+  item = q; used.push(q.id); replays = 0; answered = false; heardText = null; t0 = Date.now();
+  render();
+}
+
+function render() {
+  const p = B.parts[PI], q = item;
+  const head = `<div class="mute small">${esc(p.label || p.format)} · ${q.n}問目</div>`;
+  let body = '';
+  const ch = (q.choices || []).map((c, i) => `<button data-i="${i}"><b>${i + 1}</b>${esc(c)}</button>`).join('');
+  if (q.format === 'word' && q.skill === 'hear') body = `<p>聞いて、意味を選んでください。</p><p class="big">🔊</p><div class="choices">${ch}</div>`;
+  else if (q.format === 'word') body = `<p>意味を選んでください。</p><p class="big">${esc(q.show)}</p><div class="choices">${ch}</div>`;
+  else if (q.format === 'pick-word') body = `<p>この意味の英単語はどれ？</p><p class="big">${esc(q.cue)} <span class="mute small">${POS_JA[q.pos] || ''}</span></p><div class="choices">${ch}</div>`;
+  else if (q.format === 'pairs') body = `<p>どちらが聞こえましたか？</p><p class="big">🔊</p><div class="choices">${ch}</div>`;
+  else if (q.format === 'spot') body = `<p>文を聞いて、その中にあった意味を選んでください。</p><p class="big">🔊</p><div class="choices">${ch}</div>`;
+  else if (q.format === 'say') body = `<p>英語で言ってください。</p><p class="big">${esc(q.cue)} <span class="mute small">${POS_JA[q.pos] || ''}</span></p>
+      <p id="mic" class="mute"><kbd>Space</kbd> で録音開始／終了 · <kbd>T</kbd> で入力 ${p.hint ? ' · <kbd>H</kbd> ヒント' : ''}</p><div id="heard"></div>`;
+  else if (q.format === 'tell-meaning') body = `<p>聞いて、意味を日本語で言ってください。</p><p class="big">🔊</p>
+      <p id="mic" class="mute"><kbd>Space</kbd> で録音開始／終了 · <kbd>T</kbd> で入力</p><div id="heard"></div>`;
+  M.innerHTML = `<div class="card">${head}${body}<div id="fb"></div>
+    <div class="keys"><kbd>1</kbd>–<kbd>4</kbd> 選ぶ · <kbd>D</kbd> わからない · <kbd>R</kbd> もう一度 · <kbd>P</kbd> 一時停止 · <kbd>Esc</kbd> やめて保存</div></div>`;
+  M.querySelectorAll('.choices button').forEach(b => b.onclick = () => choose(+b.dataset.i));
+  play();
+}
+
+function play() {
+  const q = item, rate = B.parts[PI].rate || 1;
+  if (q.say) return speak(q.say, rate);
+  if (q.sentence) return speak(q.sentence, rate);
+}
+
+async function send(extra) {
+  if (answered || busy) return; busy = true;
+  const ms = Date.now() - t0;
+  const r = await api('/api/probe/answer', Object.assign({qid: item.qid, ms, replays, voice: VOICE_USED}, extra));
+  busy = false; answered = true;
+  const p = B.parts[PI];
+  if (p.reveal || item.format === 'say' || item.format === 'tell-meaning') {
+    const fb = document.getElementById('fb');
+    const ok = r.result === 'got' ? '<span class="ok">○</span>' : r.result === 'partial' ? '<span class="warn">△</span>' : '<span class="bad">×</span>';
+    fb.innerHTML = `<p>${ok} ${r.word ? `<b>${esc(r.word.en)}</b> /${esc(r.word.ipa)}/ ＝ ${esc(r.word.ja)}` : ''}</p><p class="mute small">Enter で次へ</p>`;
+    onKey = e => { if (e.key === 'Enter') { onKey = keys; next(); } else keys(e); };
+  } else next();
+}
+
+function choose(i) { send({choice: i}); }
+
+async function micToggle() {
+  const el = document.getElementById('mic');
+  if (!Mic.on) {
+    try { await Mic.start(); el.innerHTML = '<span class="rec">● 録音中</span> もう一度 Space で終了'; }
+    catch (e) { el.innerHTML = '<span class="bad">マイクが使えません。T で入力してください。</span>'; }
+    return;
+  }
+  el.textContent = '聞き取り中…';
+  const wav = await Mic.stop();
+  const lang = item.format === 'say' ? 'en' : 'ja';
+  const h = await api('/api/hear', {wav, lang});
+  if (h._status) { el.innerHTML = '<span class="warn">聞き取りがまだ準備中です。T で入力してください。</span>'; return; }
+  heardText = h.text || '';
+  el.innerHTML = '';
+  document.getElementById('heard').innerHTML = `<p>聞こえた言葉：<b>${esc(heardText || '（無音）')}</b></p>
+    <p class="mute small"><kbd>Enter</kbd> これで答える · <kbd>N</kbd> 聞き違い（自分で入力） · <kbd>Space</kbd> 言い直す</p>`;
+}
+
+function typeAnswer() {
+  const t = prompt(item.format === 'say' ? '英語で入力してください' : '意味を日本語で入力してください', heardText || '');
+  if (t !== null) send({typed: t});
+}
+
+let onKey = null;
+function keys(e) {
+  if (!item || !B) return;
+  if (e.key === 'Escape') return finish(true);
+  if (e.key === 'p' || e.key === 'P') { paused = !paused; if (paused) pauseStart = Date.now(); else pausedMs += Date.now() - pauseStart; return; }
+  if (paused) return;
+  if (e.key === 'r' || e.key === 'R') { replays++; return play(); }
+  if (e.key === 'd' || e.key === 'D') return send({dk: true});
+  const f = item.format;
+  if (f === 'say' || f === 'tell-meaning') {
+    if (e.key === ' ') { e.preventDefault(); return micToggle(); }
+    if (e.key === 't' || e.key === 'T' || e.key === 'n' || e.key === 'N') { e.preventDefault(); return typeAnswer(); }
+    if ((e.key === 'h' || e.key === 'H') && item.hint) { document.getElementById('heard').innerHTML = `<p class="mute">ヒント：${esc(item.hint)}（${item.syll}音節）</p>`; return; }
+    if (e.key === 'Enter' && heardText !== null) return send({heard: heardText});
+    return;
+  }
+  const n = parseInt(e.key, 10);
+  if (n >= 1 && n <= (item.choices || []).length) choose(n - 1);
+}
+onKey = null;
+document.addEventListener('keydown', e => { if (e.target.tagName === 'INPUT') return; (onKey || keys)(e); });
+
+function partDone() {
+  partStart = 0;
+  const nx = B.parts[PI + 1];
+  if (!nx) return finish(false);
+  M.innerHTML = `<div class="card"><h2>このパートはおしまい</h2><p>次：${esc(nx.label || nx.format)} · 約${nx.minutes || 8}分</p>
+    <button class="main" id="go">続ける ›</button> <span class="keys"><kbd>Enter</kbd></span></div>`;
+  item = null;
+  document.getElementById('go').onclick = () => { onKey = null; beginPart(PI + 1); };
+  onKey = e => { if (e.key === 'Enter') { onKey = null; beginPart(PI + 1); } };
+}
+
+async function finish(stopped) {
+  item = null; onKey = () => {};
+  const remark = stopped ? '' : (prompt('ひとこと（任意）：気づいたこと、困ったことなど', '') || '');
+  const r = await api('/api/probe/end', {brief: B.id, stopped, minutes: +((Date.now() - sitStart) / 60000).toFixed(1), remark});
+  const parts = r.parts.map(p => {
+    const edge = p.edge ? `だいたい <b>${p.edge}位</b> あたりの単語の半分がわかる <span class="mute small">（範囲 ${p.edge_range[0]}–${p.edge_range[1]}）</span>` : '';
+    const exp = p.expect.length ? `<table><tr><th>項目</th><th>予想</th><th>結果</th><th></th><th>予想の理由</th></tr>${p.expect.map(x =>
+      `<tr><td>${({got_rate:'正解率',dk_rate:'わからない率',edge:'境目'})[x.what] || x.what}</td><td>${x.expected}</td><td>${x.got}</td><td>${x.verdict === 'held' ? '<span class="ok">当たり</span>' : x.verdict === 'higher' ? '<span class="warn">上</span>' : '<span class="bad">下</span>'}</td><td class="small mute">${esc(x.why)}</td></tr>`).join('')}</table>` : '';
+    return `<div class="card"><h2>${esc(B.parts[p.part].label || p.format)}</h2><p>${p.n}問 · 正解 ${p.got} · わからない ${p.dk}${p.loans ? ' · カタカナ語 ' + p.loans : ''}</p><p>${edge}</p>${exp}</div>`;
+  }).join('');
+  const cmp = r.compare.map(c => `<p>同じ ${c.n} 語：両方○ ${c.both} · 最初だけ○ ${c.first_only} · あとだけ○ ${c.second_only} · 両方× ${c.neither}</p>`).join('');
+  const rev = r.review.map(x => `<tr><td><button onclick="speak('${esc(x.en).replace(/'/g, '')}')">▶</button> ${esc(x.en)}</td><td>${esc(x.ja)}</td><td class="mute">${x.dk ? 'わからない' : x.result === 'partial' ? 'おしい' : '×'}${x.said ? ' · 「' + esc(x.said) + '」' : ''}</td></tr>`).join('');
+  M.innerHTML = `<div class="card"><h1>${stopped ? '途中で保存しました' : 'マップ完了'}</h1><p>${r.items}問 · ${r.minutes}分 · 予想の当たり具合（Brier）${r.check.brier ?? '–'} <span class="mute small">（0.25 = コイン投げ）</span></p></div>
+    ${parts}${cmp ? '<div class="card"><h2>耳と目の比較</h2>' + cmp + '</div>' : ''}
+    <div class="card"><h2>見直し</h2><table>${rev || '<tr><td>なし</td></tr>'}</table></div><p><a href="/">ホームへ</a></p>`;
+}
+start();
+</script></body></html>

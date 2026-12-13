@@ -1,0 +1,146 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>英語チューター</title>
+<link rel="stylesheet" href="/static/style.css"><script src="/static/common.js"></script></head>
+<body><header><b>英語チューター</b>
+<a href="#today" data-t="today">今日</a><a href="#quick" data-t="quick">クイック質問</a><a href="#hearsay" data-t="hearsay">聞いて言う</a>
+<a href="#read" data-t="read">読む</a><a href="#words" data-t="words">単語</a><a href="/probe">マップ</a><span class="sp"></span><span id="st" class="mute small"></span></header>
+<main id="m"></main>
+<div id="panel" class="card"></div>
+<script>
+const M = document.getElementById('m');
+let onKey = null, H = null;
+document.addEventListener('keydown', e => { if (['INPUT', 'TEXTAREA'].includes(e.target.tagName)) return; if (e.key === 'Escape') hidePanel(); if (onKey) onKey(e); });
+window.addEventListener('hashchange', route);
+
+async function route() {
+  onKey = null; hidePanel();
+  const t = (location.hash || '#today').slice(1);
+  document.querySelectorAll('header a[data-t]').forEach(a => a.classList.toggle('on', a.dataset.t === t));
+  ({today, quick, hearsay, read, words})[t]?.();
+}
+
+async function health() {
+  H = await api('/api/health');
+  const bits = [H.hear && H.hear.ready ? '聞き取り○' : '聞き取り準備中', H.ollama ? 'ローカルAI○' : 'ローカルAIなし', H.voice === 'windows' ? 'Windows音声' : 'ブラウザ音声'];
+  document.getElementById('st').textContent = bits.join(' · ');
+}
+
+// 今日: the day in order — pending map first, then quick questions, then hear & say.
+async function today() {
+  const s = await api('/api/state');
+  const ev = s.summary || {};
+  const steps = [];
+  if (s.pending.length) steps.push(`<li><a href="/probe?brief=${s.pending[0].id}">${esc(s.pending[0].title)}</a> <span class="mute small">（マップ・約25分）</span></li>`);
+  steps.push(`<li><a href="#quick">クイック質問</a> <span class="mute small">（耳で はい／いいえ、5分）</span></li>`);
+  steps.push(`<li><a href="#hearsay">聞いて言う</a> <span class="mute small">（文をまねする、5分）</span></li>`);
+  const hc = s.hear_curve, rc = s.read_curve;
+  const curve = (c, name) => c.n >= 8 ? `<p>${name}：上位 <b>${c.edge}</b> 語あたりで半分 <span class="mute small">（${c.n}回の記録から）</span></p>` : `<p class="mute">${name}：まだ記録が少ないです（${c.n}回）</p>`;
+  M.innerHTML = `<div class="card"><h1>今日</h1><ol>${steps.join('')}</ol></div>
+    <div class="card"><h2>いまの見立て</h2>${curve(hc, '聞く')}${curve(rc, '読む')}
+    <p class="mute small">記録 ${ev.evidence ?? 0} 件 · 単語バンク ${s.bank.n} 語</p></div>`;
+}
+
+// クイック質問: a yes/no question by ear. → yes, ← no, ↓ don't know, Space replay.
+async function quick() {
+  let q = null, used = [], t0 = 0, replays = 0, done = 0, right = 0;
+  async function nextQ() {
+    q = await api('/api/qq/next', {used});
+    if (q.done) { M.innerHTML = `<div class="card"><h2>質問は全部おわりました</h2><p>${right}/${done}</p></div>`; onKey = null; return; }
+    used.push(q.id); replays = 0; t0 = Date.now();
+    M.innerHTML = `<div class="card"><h1>クイック質問</h1><p class="big">🔊</p><div id="fb"></div>
+      <div class="keys"><kbd>→</kbd> はい · <kbd>←</kbd> いいえ · <kbd>↓</kbd> わからない · <kbd>Space</kbd> もう一度 · ${done}問済み</div></div>`;
+    speak(q.q);
+  }
+  async function ans(a) {
+    const r = await api('/api/qq/answer', {id: q.id, answer: a, ms: Date.now() - t0, replays, voice: VOICE_USED});
+    done++; if (r.right) right++;
+    document.getElementById('fb').innerHTML = `<p>${r.right ? '<span class="ok">○</span>' : r.dk ? '<span class="mute">–</span>' : '<span class="bad">×</span>'}
+      ${esc(r.q)} → <b>${r.a ? 'Yes' : 'No'}</b></p><p class="mute">${esc(r.ja)}</p><p class="mute small">Enter で次へ</p>`;
+    onKey = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onKey = keys; nextQ(); } };
+  }
+  function keys(e) {
+    if (e.key === 'ArrowRight') ans('yes'); else if (e.key === 'ArrowLeft') ans('no'); else if (e.key === 'ArrowDown') ans('dk');
+    else if (e.key === ' ') { e.preventDefault(); replays++; speak(q.q); }
+  }
+  onKey = keys; nextQ();
+}
+
+// 聞いて言う: hear a sentence, say it back, see which words the listener heard.
+async function hearsay() {
+  const all = (await api('/api/sentences')).sentences;
+  let s = null, replays = 0;
+  function pick() {
+    s = all[Math.floor(Math.random() * all.length)]; replays = 0;
+    M.innerHTML = `<div class="card"><h1>聞いて言う</h1><p>聞いて、そのまままねして言ってください。</p><p class="big">🔊</p>
+      <p id="mic" class="mute"><kbd>Space</kbd> 録音開始／終了 · <kbd>R</kbd> もう一度 · <kbd>S</kbd> 文を見る · <kbd>T</kbd> 入力 · <kbd>N</kbd> 次へ</p><div id="out"></div></div>`;
+    speak(s.en);
+  }
+  async function submit(extra) {
+    const r = await api('/api/say_back', Object.assign({id: s.id, replays}, extra));
+    if (r.error) { document.getElementById('mic').innerHTML = '<span class="warn">聞き取りがまだ準備中です。T で入力できます。</span>'; return; }
+    document.getElementById('out').innerHTML = `<p style="font-size:22px">${r.diff.map(x => `<span class="${x.s}">${esc(x.w)}</span>`).join(' ')}</p>
+      <p class="small"><span class="said">緑</span>＝言えた · <span class="missing">赤</span>＝聞こえなかった · <span class="extra">黄</span>＝余分</p>
+      <p>${esc(r.en)}<br><span class="mute">${esc(r.ja)}</span></p><p class="mute small">聞こえた言葉：${esc(r.heard || '（無音）')}</p>`;
+  }
+  onKey = async e => {
+    const el = document.getElementById('mic');
+    if (e.key === ' ') {
+      e.preventDefault();
+      if (!Mic.on) { try { await Mic.start(); el.innerHTML = '<span class="rec">● 録音中</span>'; } catch (_) { el.innerHTML = '<span class="bad">マイクが使えません。T で入力してください。</span>'; } return; }
+      el.textContent = '聞き取り中…'; submit({wav: await Mic.stop()});
+    } else if (e.key === 'r' || e.key === 'R') { replays++; speak(s.en); }
+    else if (e.key === 's' || e.key === 'S') document.getElementById('out').innerHTML = `<p>${esc(s.en)}</p>`;
+    else if (e.key === 't' || e.key === 'T') { const t = prompt('聞こえたとおりに英語で入力'); if (t !== null) submit({typed: t}); }
+    else if (e.key === 'n' || e.key === 'N') pick();
+  };
+  pick();
+}
+
+// 読む: paste English, hover a word for the English word panel.
+async function read() {
+  const s = await api('/api/state');
+  M.innerHTML = `<div class="card"><h1>読む</h1><p class="mute">英文を貼りつけると、単語にカーソルを当てて調べられます。</p>
+    <textarea id="tx" rows="5" placeholder="English text…"></textarea><p><button class="main" id="mk">読みはじめる</button></p>
+    ${s.texts.length ? '<p class="small">前の文章：' + s.texts.map(t => `<a href="#" data-id="${t.id}">${esc(t.title)}</a>`).join(' · ') + '</p>' : ''}</div><div id="tv"></div>`;
+  document.getElementById('mk').onclick = async () => show(await api('/api/text', {text: document.getElementById('tx').value}));
+  M.querySelectorAll('a[data-id]').forEach(a => a.onclick = async e => { e.preventDefault(); show(await api('/api/text?id=' + a.dataset.id)); });
+}
+function show(t) {
+  if (t.error) return alert(t.error);
+  document.getElementById('tv').innerHTML = t.sentences.map((s, i) => `<div class="card"><p style="font-size:19px">${s.tokens.map(k =>
+    k.id ? `<span class="tok" data-w="${esc(k.t)}">${esc(k.t)}</span>` : esc(k.t)).join('')}
+    <button class="small" onclick="speak(${esc(JSON.stringify(s.en))})">▶</button> <button class="small" data-tr="${i}">訳</button></p><p class="mute" id="tr${i}"></p></div>`).join('');
+  document.querySelectorAll('.tok').forEach(el => { el.onmouseenter = () => panel(el.dataset.w, el); el.onclick = () => { panel(el.dataset.w, el); speak(el.dataset.w); }; });
+  document.querySelectorAll('button[data-tr]').forEach(b => b.onclick = async () => {
+    const i = b.dataset.tr, o = document.getElementById('tr' + i); o.textContent = '訳しています…';
+    const r = await api('/api/translate', {text: t.sentences[i].en});
+    o.innerHTML = r.ja ? esc(r.ja) + ' <span class="small">（機械訳・ローカルAI）</span>' : 'ローカルAIが使えません（Ollama が起動していないかもしれません）';
+  });
+}
+let _pw = null;
+async function panel(w) {
+  if (_pw === w) return; _pw = w;
+  const p = await api('/api/word?w=' + encodeURIComponent(w));
+  const el = document.getElementById('panel');
+  if (!p.found) { el.innerHTML = `<b>${esc(w)}</b><p class="mute">単語バンクにありません</p>`; el.style.display = 'block'; return; }
+  const hist = p.history.map(h => ({got: '○', partial: '△', missed: '×'})[h.result] || '·').join('');
+  el.innerHTML = `<div style="display:flex;justify-content:space-between"><span class="big" style="font-size:26px">${esc(p.en)}</span><button onclick="speak('${esc(p.en)}')">🔊</button></div>
+    <p>/${esc(p.ipa)}/ · ${p.syll}音節 · ${POS_JA[p.pos] || ''}</p>
+    <p style="font-size:20px">${esc(p.cue.show)}${p.cue.kana && p.cue.kana !== p.cue.show ? ' <span class="mute small">' + esc(p.cue.kana) + '</span>' : ''}</p>
+    ${p.cues.length > 1 ? '<p class="small">ほかの意味：' + p.cues.slice(1, 5).map(c => esc(c.show || c)).join('、') + '</p>' : ''}
+    <p class="small mute">${esc((p.senses_en || []).slice(0, 3).join('; '))}</p>
+    <p class="small">頻度 ${p.rank}位 · 帯 ${p.band}${p.tags.includes('loan') ? ' · <span class="warn">カタカナ語あり</span>' : ''}</p>
+    ${p.pairs.length ? '<p class="small">似た音：' + p.pairs.map(x => `<a href="#" onclick="speak('${esc(x.a)}');setTimeout(()=>speak('${esc(x.b)}'),900);return false">${esc(x.a)} / ${esc(x.b)}</a>`).join(' · ') + '</p>' : ''}
+    ${hist ? '<p class="small">記録：' + hist + '</p>' : ''}<p class="small mute">Esc で閉じる</p>`;
+  el.style.display = 'block';
+}
+function hidePanel() { document.getElementById('panel').style.display = 'none'; _pw = null; }
+
+// 単語: every word with a record.
+async function words() {
+  const r = await api('/api/words');
+  M.innerHTML = `<div class="card"><h1>単語</h1><p class="mute small">記録のある単語 ${r.words.length} 語（新しい順）</p>
+    <table><tr><th>英語</th><th>日本語</th><th>頻度</th><th>記録</th></tr>${r.words.map(w => `<tr><td><a href="#" onclick="speak('${esc(w.en)}');return false">${esc(w.en)}</a></td><td>${esc(w.ja)}</td><td>${w.rank}</td>
+    <td class="small">${Object.entries(w.by).map(([k, v]) => ({hear: '耳', read: '目', say: '口', write: '手'})[k] + ' ' + v.join('').replace(/g/g, '○').replace(/p/g, '△').replace(/m/g, '×')).join(' · ')}</td></tr>`).join('')}</table></div>`;
+}
+health(); route();
+</script></body></html>

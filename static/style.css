@@ -1,0 +1,20 @@
+:root{--bg:#14161a;--panel:#1d2026;--line:#2c313a;--text:#e8e6e3;--mute:#9aa0a8;--acc:#7cc4ff;--ok:#7fd88a;--bad:#ff8a80;--warn:#ffd27a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 "Yu Gothic UI","Meiryo",system-ui,sans-serif}
+header{display:flex;gap:14px;align-items:center;padding:10px 18px;border-bottom:1px solid var(--line);background:var(--panel)}
+header a{color:var(--mute);text-decoration:none}header a.on,header a:hover{color:var(--text)}header .sp{flex:1}
+main{max-width:860px;margin:0 auto;padding:22px 18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:0 0 14px}
+h1{font-size:22px;margin:0 0 8px}h2{font-size:18px;margin:0 0 8px}.mute{color:var(--mute)}.small{font-size:13px}
+button{background:#2a3140;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px 14px;font:inherit;cursor:pointer}
+button:hover{border-color:var(--acc)}button.main{background:#245; border-color:#38a}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+.choices button{text-align:left;padding:14px;font-size:18px}.choices button b{color:var(--acc);margin-right:8px}
+.big{font-size:34px;font-weight:600;letter-spacing:.5px}.ok{color:var(--ok)}.bad{color:var(--bad)}.warn{color:var(--warn)}
+.keys{color:var(--mute);font-size:13px;margin-top:10px}kbd{border:1px solid var(--line);border-radius:4px;padding:0 5px;font-size:12px}
+table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;font-size:14px}
+.bar{height:10px;background:#2a3140;border-radius:5px;overflow:hidden}.bar i{display:block;height:100%;background:var(--acc)}
+.tok{cursor:pointer;border-radius:3px}.tok:hover{background:#2a3a55}.tok.known{border-bottom:1px dotted var(--mute)}
+#panel{position:fixed;right:16px;top:70px;width:320px;max-height:80vh;overflow:auto;display:none;z-index:9}
+.said{color:var(--ok)}.missing{color:var(--bad);text-decoration:underline}.extra{color:var(--warn);font-style:italic}
+input,textarea{background:#101215;color:var(--text);border:1px solid var(--line);border-radius:6px;padding:8px;font:inherit;width:100%}
+.rec{color:var(--bad);font-weight:600}

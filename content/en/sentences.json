@@ -1,0 +1,418 @@
+{
+ "_note": "Short everyday sentences for Hear & say and the spot format. Written by Claude (2026-12-13); Japanese not native-checked.",
+ "sentences": [
+  {
+   "id": "s001",
+   "target": "water",
+   "en": "I drink a lot of water.",
+   "ja": "私は水をたくさん飲みます。",
+   "rank": 238
+  },
+  {
+   "id": "s002",
+   "target": "morning",
+   "en": "I run every morning.",
+   "ja": "私は毎朝走ります。",
+   "rank": 390
+  },
+  {
+   "id": "s003",
+   "target": "cold",
+   "en": "It is very cold today.",
+   "ja": "今日はとても寒いです。",
+   "rank": 786
+  },
+  {
+   "id": "s004",
+   "target": "station",
+   "en": "The station is near my house.",
+   "ja": "駅は私の家の近くです。",
+   "rank": 828
+  },
+  {
+   "id": "s005",
+   "target": "hungry",
+   "en": "I'm hungry, so let's eat.",
+   "ja": "お腹がすいたので食べましょう。",
+   "rank": 2368
+  },
+  {
+   "id": "s006",
+   "target": "borrow",
+   "en": "Can I borrow your pen?",
+   "ja": "ペンを借りてもいいですか。",
+   "rank": 4457
+  },
+  {
+   "id": "s007",
+   "target": "late",
+   "en": "Sorry, I'm late.",
+   "ja": "遅れてすみません。",
+   "rank": 379
+  },
+  {
+   "id": "s008",
+   "target": "weather",
+   "en": "The weather is nice today.",
+   "ja": "今日は天気がいいです。",
+   "rank": 1120
+  },
+  {
+   "id": "s009",
+   "target": "umbrella",
+   "en": "Don't forget your umbrella.",
+   "ja": "傘を忘れないでね。",
+   "rank": 5138
+  },
+  {
+   "id": "s010",
+   "target": "tired",
+   "en": "I was tired after work.",
+   "ja": "仕事のあと疲れていました。",
+   "rank": 1538
+  },
+  {
+   "id": "s011",
+   "target": "cheap",
+   "en": "This shirt was really cheap.",
+   "ja": "このシャツは本当に安かった。",
+   "rank": 1513
+  },
+  {
+   "id": "s012",
+   "target": "kitchen",
+   "en": "My mother is in the kitchen.",
+   "ja": "母は台所にいます。",
+   "rank": 1692
+  },
+  {
+   "id": "s013",
+   "target": "breakfast",
+   "en": "I didn't eat breakfast.",
+   "ja": "朝ごはんを食べませんでした。",
+   "rank": 1791
+  },
+  {
+   "id": "s014",
+   "target": "lost",
+   "en": "We got lost in the city.",
+   "ja": "私たちは街で道に迷いました。",
+   "rank": 333
+  },
+  {
+   "id": "s015",
+   "target": "quiet",
+   "en": "Please be quiet in the library.",
+   "ja": "図書館では静かにしてください。",
+   "rank": 1697
+  },
+  {
+   "id": "s016",
+   "target": "win",
+   "en": "Our team will win tomorrow.",
+   "ja": "私たちのチームは明日勝つでしょう。",
+   "rank": 339
+  },
+  {
+   "id": "s017",
+   "target": "practice",
+   "en": "I practice every night.",
+   "ja": "私は毎晩練習します。",
+   "rank": 729
+  },
+  {
+   "id": "s018",
+   "target": "enemy",
+   "en": "The enemy is behind the wall.",
+   "ja": "敵は壁の後ろにいます。",
+   "rank": 1547
+  },
+  {
+   "id": "s019",
+   "target": "sword",
+   "en": "He drew his sword.",
+   "ja": "彼は刀を抜いた。",
+   "rank": 2688
+  },
+  {
+   "id": "s020",
+   "target": "castle",
+   "en": "The castle is on the hill.",
+   "ja": "城は丘の上にあります。",
+   "rank": 2352
+  },
+  {
+   "id": "s021",
+   "target": "rival",
+   "en": "She is my biggest rival.",
+   "ja": "彼女は私の一番のライバルです。",
+   "rank": 3535
+  },
+  {
+   "id": "s022",
+   "target": "lord",
+   "en": "The lord built a new castle.",
+   "ja": "領主は新しい城を建てた。",
+   "rank": 658
+  },
+  {
+   "id": "s023",
+   "target": "battle",
+   "en": "The battle lasted all day.",
+   "ja": "戦いは一日中続いた。",
+   "rank": 948
+  },
+  {
+   "id": "s024",
+   "target": "neighbor",
+   "en": "My neighbor has two dogs.",
+   "ja": "隣の人は犬を二匹飼っています。",
+   "rank": 3893
+  },
+  {
+   "id": "s025",
+   "target": "honest",
+   "en": "Please be honest with me.",
+   "ja": "私には正直に話してください。",
+   "rank": 1450
+  },
+  {
+   "id": "s027",
+   "target": "explain",
+   "en": "Can you explain that again?",
+   "ja": "それをもう一度説明してくれますか。",
+   "rank": 1064
+  },
+  {
+   "id": "s028",
+   "target": "remember",
+   "en": "I don't remember his name.",
+   "ja": "彼の名前を覚えていません。",
+   "rank": 346
+  },
+  {
+   "id": "s029",
+   "target": "choose",
+   "en": "You can choose one.",
+   "ja": "一つ選んでいいですよ。",
+   "rank": 1012
+  },
+  {
+   "id": "s030",
+   "target": "decide",
+   "en": "I can't decide what to eat.",
+   "ja": "何を食べるか決められません。",
+   "rank": 1316
+  },
+  {
+   "id": "s031",
+   "target": "mistake",
+   "en": "Everyone makes mistakes.",
+   "ja": "誰でも間違いをします。",
+   "rank": 1629
+  },
+  {
+   "id": "s032",
+   "target": "spend",
+   "en": "I spend too much money.",
+   "ja": "私はお金を使いすぎます。",
+   "rank": 899
+  },
+  {
+   "id": "s033",
+   "target": "wait",
+   "en": "Wait here for a minute.",
+   "ja": "ここで少し待っていて。",
+   "rank": 374
+  },
+  {
+   "id": "s034",
+   "target": "problem",
+   "en": "That's not a problem.",
+   "ja": "それは問題じゃないよ。",
+   "rank": 326
+  },
+  {
+   "id": "s035",
+   "target": "answer",
+   "en": "I know the answer.",
+   "ja": "答えがわかります。",
+   "rank": 553
+  },
+  {
+   "id": "s036",
+   "target": "listen",
+   "en": "Listen to this song.",
+   "ja": "この歌を聞いて。",
+   "rank": 727
+  },
+  {
+   "id": "s037",
+   "target": "travel",
+   "en": "I want to travel to Spain.",
+   "ja": "スペインに旅行したい。",
+   "rank": 858
+  },
+  {
+   "id": "s038",
+   "target": "ticket",
+   "en": "I lost my ticket.",
+   "ja": "切符をなくしました。",
+   "rank": 1817
+  },
+  {
+   "id": "s039",
+   "target": "cheap",
+   "en": "The food here is cheap and good.",
+   "ja": "ここの料理は安くておいしい。",
+   "rank": 1513
+  },
+  {
+   "id": "s040",
+   "target": "busy",
+   "en": "I'm busy this week.",
+   "ja": "今週は忙しいです。",
+   "rank": 1385
+  },
+  {
+   "id": "s041",
+   "target": "hurt",
+   "en": "My leg hurts.",
+   "ja": "足が痛いです。",
+   "rank": 955
+  },
+  {
+   "id": "s042",
+   "target": "weak",
+   "en": "I'm weak at math.",
+   "ja": "私は数学が苦手です。",
+   "rank": 1677
+  },
+  {
+   "id": "s043",
+   "target": "strong",
+   "en": "He is strong but slow.",
+   "ja": "彼は強いけど遅い。",
+   "rank": 503
+  },
+  {
+   "id": "s044",
+   "target": "dream",
+   "en": "I had a strange dream.",
+   "ja": "変な夢を見ました。",
+   "rank": 1018
+  },
+  {
+   "id": "s045",
+   "target": "promise",
+   "en": "I promise I'll call you.",
+   "ja": "電話するって約束するよ。",
+   "rank": 1529
+  },
+  {
+   "id": "s046",
+   "target": "anger",
+   "en": "He could not hide his anger.",
+   "ja": "彼は怒りを隠せなかった。",
+   "rank": 2462
+  },
+  {
+   "id": "s047",
+   "target": "proud",
+   "en": "I'm proud of you.",
+   "ja": "あなたを誇りに思います。",
+   "rank": 1328
+  },
+  {
+   "id": "s048",
+   "target": "match",
+   "en": "We lost the match by one point.",
+   "ja": "一点差で試合に負けた。",
+   "rank": 616
+  },
+  {
+   "id": "s049",
+   "target": "attack",
+   "en": "They attacked at night.",
+   "ja": "彼らは夜に攻撃した。",
+   "rank": 666
+  },
+  {
+   "id": "s050",
+   "target": "defend",
+   "en": "You need to defend better.",
+   "ja": "もっと上手に守らないと。",
+   "rank": 2273
+  },
+  {
+   "id": "s051",
+   "target": "shout",
+   "en": "Don't shout at me.",
+   "ja": "私に怒鳴らないで。",
+   "rank": 4178
+  },
+  {
+   "id": "s052",
+   "target": "whisper",
+   "en": "She whispered his name.",
+   "ja": "彼女は彼の名前をささやいた。",
+   "rank": 6030
+  },
+  {
+   "id": "s053",
+   "target": "crowd",
+   "en": "A crowd was waiting outside.",
+   "ja": "外で群衆が待っていた。",
+   "rank": 1545
+  },
+  {
+   "id": "s054",
+   "target": "harvest",
+   "en": "The harvest was good this year.",
+   "ja": "今年は収穫がよかった。",
+   "rank": 4301
+  },
+  {
+   "id": "s055",
+   "target": "ancient",
+   "en": "This is an ancient temple.",
+   "ja": "これは古いお寺です。",
+   "rank": 1588
+  },
+  {
+   "id": "s056",
+   "target": "village",
+   "en": "He grew up in a small village.",
+   "ja": "彼は小さな村で育った。",
+   "rank": 1246
+  },
+  {
+   "id": "s057",
+   "target": "river",
+   "en": "We swam in the river.",
+   "ja": "私たちは川で泳いだ。",
+   "rank": 776
+  },
+  {
+   "id": "s058",
+   "target": "island",
+   "en": "They live on a small island.",
+   "ja": "彼らは小さな島に住んでいる。",
+   "rank": 821
+  },
+  {
+   "id": "s059",
+   "target": "chance",
+   "en": "Give me one more chance.",
+   "ja": "もう一度チャンスをください。",
+   "rank": 452
+  },
+  {
+   "id": "s060",
+   "target": "nervous",
+   "en": "I get nervous before a game.",
+   "ja": "試合の前は緊張します。",
+   "rank": 2484
+  }
+ ]
+}

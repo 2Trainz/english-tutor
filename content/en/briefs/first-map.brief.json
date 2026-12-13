@@ -1,0 +1,75 @@
+{
+ "id": "first-map",
+ "title": "はじめてのマップ：英語の単語、耳と目と口",
+ "note": "あなたの英語が今どこにあるかを測ります。正解・不正解はあとでまとめて見せます。わからないときは D を押してください。当てずっぽうより「わからない」のほうが役に立ちます。",
+ "written_by": "the cloud model (starter brief shipped with the program; a real brief is written per learner)",
+ "parts": [
+  {
+   "format": "word",
+   "skill": "hear",
+   "label": "聞いて、意味を選ぶ",
+   "bands": [
+    0,
+    5
+   ],
+   "minutes": 7,
+   "max_items": 28,
+   "reveal": false,
+   "expect": {
+    "got_rate": 0.55,
+    "dk_rate": 0.25,
+    "why": {
+     "got_rate": "学校で英語を学んだ大人なら、よく使う単語は耳でもわかり、1,000位あたりから落ちてくるはず。",
+     "dk_rate": "出題はすべての帯から選ぶので、4分の1くらいははっきり知らない単語になるはず。"
+    }
+   }
+  },
+  {
+   "format": "pick-word",
+   "same_as": 0,
+   "label": "同じ単語を、こんどは文字で",
+   "minutes": 6,
+   "max_items": 28,
+   "reveal": false,
+   "expect": {
+    "got_rate": 0.7,
+    "why": {
+     "got_rate": "学校英語は読むことから入るので、同じ単語でも耳より目のほうがわかるはず。"
+    }
+   }
+  },
+  {
+   "format": "pairs",
+   "label": "似た音を聞き分ける（r/l, b/v など）",
+   "bands": [
+    0,
+    4
+   ],
+   "minutes": 4,
+   "max_items": 16,
+   "expect": {
+    "got_rate": 0.65,
+    "why": {
+     "got_rate": "r/l や母音のペアは多くの日本語話者で五分五分（0.5）に近く、b/v や s/th はもう少し上がるはず。"
+    }
+   }
+  },
+  {
+   "format": "say",
+   "label": "日本語を見て、英語で言う",
+   "bands": [
+    0,
+    2
+   ],
+   "pinned_only": true,
+   "minutes": 6,
+   "max_items": 15,
+   "expect": {
+    "got_rate": 0.45,
+    "why": {
+     "got_rate": "何もない状態から英単語を言うのはいちばん難しい段階。よく使う単語だけなので、半分くらい。"
+    }
+   }
+  }
+ ]
+}

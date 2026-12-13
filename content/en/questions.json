@@ -1,0 +1,795 @@
+{
+ "_note": "Yes/no questions heard once, one target word each. Written by Claude (build chat, 2026-12-13); English is Claude's, Japanese not native-checked.",
+ "questions": [
+  {
+   "id": "q014",
+   "target": "w:year",
+   "rank": 99,
+   "q": "Is a year twelve months?",
+   "a": true,
+   "ja": "一年は十二か月ですか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q012",
+   "target": "w:money",
+   "rank": 177,
+   "q": "Can you buy food with money?",
+   "a": true,
+   "ja": "お金で食べ物を買えますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q003",
+   "target": "w:night",
+   "rank": 187,
+   "q": "Is the sun out at night?",
+   "a": false,
+   "ja": "夜に太陽は出ていますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q013",
+   "target": "w:week",
+   "rank": 211,
+   "q": "Does a week have ten days?",
+   "a": false,
+   "ja": "一週間は十日ですか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q001",
+   "target": "w:water",
+   "rank": 238,
+   "q": "Is water wet?",
+   "a": true,
+   "ja": "水は濡れていますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q009",
+   "target": "w:car",
+   "rank": 276,
+   "q": "Does a car have wheels?",
+   "a": true,
+   "ja": "車には車輪がありますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q005",
+   "target": "w:book",
+   "rank": 295,
+   "q": "Can you read a book?",
+   "a": true,
+   "ja": "本は読めますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q008",
+   "target": "w:morning",
+   "rank": 390,
+   "q": "Do you eat breakfast in the morning?",
+   "a": true,
+   "ja": "朝ごはんは朝に食べますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q016",
+   "target": "w:baby",
+   "rank": 451,
+   "q": "Can a baby drive?",
+   "a": false,
+   "ja": "赤ちゃんは運転できますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q021",
+   "target": "w:summer",
+   "rank": 492,
+   "q": "Is summer cold in Tokyo?",
+   "a": false,
+   "ja": "東京の夏は寒いですか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q007",
+   "target": "w:hot",
+   "rank": 570,
+   "q": "Is snow hot?",
+   "a": false,
+   "ja": "雪は熱いですか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q002",
+   "target": "w:eat",
+   "rank": 609,
+   "q": "Do cats eat fish?",
+   "a": true,
+   "ja": "猫は魚を食べますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q004",
+   "target": "w:dog",
+   "rank": 653,
+   "q": "Can a dog fly?",
+   "a": false,
+   "ja": "犬は飛べますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q015",
+   "target": "w:door",
+   "rank": 683,
+   "q": "Can you open a door?",
+   "a": true,
+   "ja": "ドアは開けられますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q037",
+   "target": "w:lose",
+   "rank": 690,
+   "q": "Does the loser win?",
+   "a": false,
+   "ja": "負けた人は勝ちますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q018",
+   "target": "w:sea",
+   "rank": 731,
+   "q": "Is the sea salty?",
+   "a": true,
+   "ja": "海はしょっぱいですか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q011",
+   "target": "w:sleep",
+   "rank": 746,
+   "q": "Do people sleep at night?",
+   "a": true,
+   "ja": "人は夜に寝ますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q006",
+   "target": "w:cold",
+   "rank": 786,
+   "q": "Is ice cold?",
+   "a": true,
+   "ja": "氷は冷たいですか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q039",
+   "target": "w:island",
+   "rank": 821,
+   "q": "Is Japan an island country?",
+   "a": true,
+   "ja": "日本は島国ですか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q020",
+   "target": "w:heavy",
+   "rank": 911,
+   "q": "Is a feather heavy?",
+   "a": false,
+   "ja": "羽は重いですか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q038",
+   "target": "w:spring",
+   "rank": 1006,
+   "q": "Does spring come after winter?",
+   "a": true,
+   "ja": "春は冬のあとに来ますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q032",
+   "target": "w:wear",
+   "rank": 1008,
+   "q": "Do you wear shoes on your hands?",
+   "a": false,
+   "ja": "手に靴をはきますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q025",
+   "target": "w:doctor",
+   "rank": 1040,
+   "q": "Do doctors help sick people?",
+   "a": true,
+   "ja": "医者は病気の人を助けますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q010",
+   "target": "w:fish",
+   "rank": 1044,
+   "q": "Do fish live in water?",
+   "a": true,
+   "ja": "魚は水の中に住んでいますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q024",
+   "target": "w:teacher",
+   "rank": 1095,
+   "q": "Does a teacher teach?",
+   "a": true,
+   "ja": "先生は教えますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q019",
+   "target": "w:tree",
+   "rank": 1171,
+   "q": "Do trees grow?",
+   "a": true,
+   "ja": "木は育ちますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q046",
+   "target": "w:bridge",
+   "rank": 1337,
+   "q": "Do you walk across a bridge?",
+   "a": true,
+   "ja": "橋を歩いて渡りますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q048",
+   "target": "w:honest",
+   "rank": 1450,
+   "q": "Do honest people lie?",
+   "a": false,
+   "ja": "正直な人はうそをつきますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q023",
+   "target": "w:mountain",
+   "rank": 1454,
+   "q": "Is a mountain small?",
+   "a": false,
+   "ja": "山は小さいですか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q034",
+   "target": "w:cheap",
+   "rank": 1513,
+   "q": "Is gold cheap?",
+   "a": false,
+   "ja": "金は安いですか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q017",
+   "target": "w:rain",
+   "rank": 1531,
+   "q": "Does rain come from the sky?",
+   "a": true,
+   "ja": "雨は空から降りますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q036",
+   "target": "w:tired",
+   "rank": 1538,
+   "q": "Do you sleep when you are tired?",
+   "a": true,
+   "ja": "疲れたら寝ますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q077",
+   "target": "w:crowd",
+   "rank": 1545,
+   "q": "Is a crowd one person?",
+   "a": false,
+   "ja": "群衆は一人ですか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q042",
+   "target": "w:enemy",
+   "rank": 1547,
+   "q": "Is an enemy a friend?",
+   "a": false,
+   "ja": "敵は友達ですか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q043",
+   "target": "w:moon",
+   "rank": 1553,
+   "q": "Does the moon go around the earth?",
+   "a": true,
+   "ja": "月は地球のまわりを回りますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q061",
+   "target": "w:debt",
+   "rank": 1565,
+   "q": "Is debt money you owe?",
+   "a": true,
+   "ja": "借金は返すべきお金ですか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q064",
+   "target": "w:ancient",
+   "rank": 1588,
+   "q": "Is ancient history new?",
+   "a": false,
+   "ja": "古代の歴史は新しいですか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q026",
+   "target": "w:kitchen",
+   "rank": 1692,
+   "q": "Do you cook in a kitchen?",
+   "a": true,
+   "ja": "台所で料理をしますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q029",
+   "target": "w:quiet",
+   "rank": 1697,
+   "q": "Is a library quiet?",
+   "a": true,
+   "ja": "図書館は静かですか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q030",
+   "target": "w:empty",
+   "rank": 1866,
+   "q": "Is an empty cup full?",
+   "a": false,
+   "ja": "空のカップは満杯ですか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q051",
+   "target": "w:rent",
+   "rank": 1902,
+   "q": "Do you pay rent for a house?",
+   "a": true,
+   "ja": "家の家賃を払いますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q022",
+   "target": "w:sing",
+   "rank": 2052,
+   "q": "Can birds sing?",
+   "a": true,
+   "ja": "鳥は歌えますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q044",
+   "target": "w:wet",
+   "rank": 2055,
+   "q": "Is a dry towel wet?",
+   "a": false,
+   "ja": "乾いたタオルは濡れていますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q028",
+   "target": "w:blind",
+   "rank": 2094,
+   "q": "Can a blind man see?",
+   "a": false,
+   "ja": "目の見えない人は見えますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q065",
+   "target": "w:earn",
+   "rank": 2236,
+   "q": "Do you earn money at work?",
+   "a": true,
+   "ja": "仕事でお金を稼ぎますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q045",
+   "target": "w:pocket",
+   "rank": 2249,
+   "q": "Can a pocket hold a coin?",
+   "a": true,
+   "ja": "ポケットに硬貨は入りますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q027",
+   "target": "w:egg",
+   "rank": 2315,
+   "q": "Do chickens lay eggs?",
+   "a": true,
+   "ja": "鶏は卵を産みますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q041",
+   "target": "w:castle",
+   "rank": 2352,
+   "q": "Do kings live in castles?",
+   "a": true,
+   "ja": "王様は城に住んでいますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q035",
+   "target": "w:hungry",
+   "rank": 2368,
+   "q": "Do you eat when you are hungry?",
+   "a": true,
+   "ja": "お腹がすいたら食べますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q047",
+   "target": "w:ghost",
+   "rank": 2479,
+   "q": "Are ghosts real?",
+   "a": false,
+   "ja": "幽霊は本当にいますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q058",
+   "target": "w:narrow",
+   "rank": 2611,
+   "q": "Is a narrow road wide?",
+   "a": false,
+   "ja": "狭い道は広いですか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q040",
+   "target": "w:sword",
+   "rank": 2688,
+   "q": "Is a sword sharp?",
+   "a": true,
+   "ja": "刀は鋭いですか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q056",
+   "target": "w:brave",
+   "rank": 2803,
+   "q": "Are brave people afraid of everything?",
+   "a": false,
+   "ja": "勇敢な人は何でも怖がりますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q080",
+   "target": "w:dawn",
+   "rank": 3075,
+   "q": "Does dawn come in the evening?",
+   "a": false,
+   "ja": "夜明けは夕方に来ますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q074",
+   "target": "w:lazy",
+   "rank": 3206,
+   "q": "Do lazy people work hard?",
+   "a": false,
+   "ja": "怠けた人は一生懸命働きますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q067",
+   "target": "w:clever",
+   "rank": 3339,
+   "q": "Is a clever person smart?",
+   "a": true,
+   "ja": "賢い人は頭がいいですか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q054",
+   "target": "w:ceiling",
+   "rank": 3500,
+   "q": "Is the ceiling under the floor?",
+   "a": false,
+   "ja": "天井は床の下にありますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q063",
+   "target": "w:rival",
+   "rank": 3535,
+   "q": "Do rivals want to win?",
+   "a": true,
+   "ja": "ライバルは勝ちたいですか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q052",
+   "target": "w:neighbor",
+   "rank": 3893,
+   "q": "Does a neighbor live far away?",
+   "a": false,
+   "ja": "隣人は遠くに住んでいますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q062",
+   "target": "w:witch",
+   "rank": 3915,
+   "q": "Can a witch be a man in stories?",
+   "a": true,
+   "ja": "物語では魔女が男のこともありますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q069",
+   "target": "w:pour",
+   "rank": 3950,
+   "q": "Do you pour tea into a cup?",
+   "a": true,
+   "ja": "お茶をカップに注ぎますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q066",
+   "target": "w:fold",
+   "rank": 4032,
+   "q": "Can you fold paper?",
+   "a": true,
+   "ja": "紙は折れますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q033",
+   "target": "w:tooth",
+   "rank": 4061,
+   "q": "Do you brush your teeth?",
+   "a": true,
+   "ja": "歯をみがきますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q049",
+   "target": "w:shout",
+   "rank": 4178,
+   "q": "Is a shout quiet?",
+   "a": false,
+   "ja": "叫び声は静かですか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q073",
+   "target": "w:harvest",
+   "rank": 4301,
+   "q": "Do farmers harvest rice?",
+   "a": true,
+   "ja": "農家は米を収穫しますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q053",
+   "target": "w:nephew",
+   "rank": 4422,
+   "q": "Is your nephew a woman?",
+   "a": false,
+   "ja": "甥は女性ですか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q079",
+   "target": "w:wrist",
+   "rank": 4451,
+   "q": "Is your wrist on your foot?",
+   "a": false,
+   "ja": "手首は足にありますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q031",
+   "target": "w:borrow",
+   "rank": 4457,
+   "q": "Can you borrow a book?",
+   "a": true,
+   "ja": "本は借りられますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q071",
+   "target": "w:flour",
+   "rank": 4475,
+   "q": "Is bread made from flour?",
+   "a": true,
+   "ja": "パンは小麦粉から作りますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q072",
+   "target": "w:steep",
+   "rank": 4555,
+   "q": "Is a steep hill easy to climb?",
+   "a": false,
+   "ja": "急な坂は登りやすいですか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q050",
+   "target": "w:melt",
+   "rank": 4710,
+   "q": "Does ice melt in the sun?",
+   "a": true,
+   "ja": "氷は日なたで溶けますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q070",
+   "target": "w:cough",
+   "rank": 4756,
+   "q": "Do sick people cough?",
+   "a": true,
+   "ja": "病気の人はせきをしますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q068",
+   "target": "w:dull",
+   "rank": 4809,
+   "q": "Is a dull knife sharp?",
+   "a": false,
+   "ja": "切れないナイフは鋭いですか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q076",
+   "target": "w:bury",
+   "rank": 5095,
+   "q": "Do dogs bury bones?",
+   "a": true,
+   "ja": "犬は骨を埋めますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q078",
+   "target": "w:sour",
+   "rank": 5185,
+   "q": "Is a lemon sour?",
+   "a": true,
+   "ja": "レモンはすっぱいですか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q055",
+   "target": "w:swallow",
+   "rank": 5239,
+   "q": "Can a snake swallow an egg?",
+   "a": true,
+   "ja": "ヘビは卵を飲み込めますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q060",
+   "target": "w:boil",
+   "rank": 5409,
+   "q": "Does water boil when it is hot?",
+   "a": true,
+   "ja": "水は熱いと沸騰しますか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q075",
+   "target": "w:whisper",
+   "rank": 6030,
+   "q": "Is a whisper loud?",
+   "a": false,
+   "ja": "ささやきは大きな声ですか。",
+   "native_checked": false,
+   "voice_checked": false
+  },
+  {
+   "id": "q059",
+   "target": "w:feather",
+   "rank": 6358,
+   "q": "Do birds have feathers?",
+   "a": true,
+   "ja": "鳥には羽がありますか。",
+   "native_checked": false,
+   "voice_checked": false
+  }
+ ]
+}

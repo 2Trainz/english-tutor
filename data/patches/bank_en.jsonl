@@ -1,0 +1,389 @@
+# Hand fixes to the English bank. Each row: what was fixed and why. Applied by tools/build_bank_en.py.
+{"v": 1, "id": "bank-c1", "en": "like", "cue": ["好き", "すき"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c2", "en": "out", "cue": ["外", "そと"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c3", "en": "more", "cue": ["もっと", "もっと"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c4", "en": "time", "cue": ["時", "とき"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c5", "en": "get", "cue": ["手に入れる", "てにいれる"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c6", "en": "people", "cue": ["人々", "ひとびと"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c7", "en": "good", "cue": ["良い", "よい"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c8", "en": "only", "cue": ["だけ", "だけ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c9", "en": "first", "cue": ["最初", "さいしょ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c10", "en": "make", "cue": ["作る", "つくる"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c11", "en": "want", "cue": ["欲しい", "ほしい"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c12", "en": "go", "cue": ["行く", "いく"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c13", "en": "well", "cue": ["よく", "よく"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c14", "en": "way", "cue": ["方法", "ほうほう"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c15", "en": "most", "cue": ["最も", "もっとも"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c16", "en": "much", "cue": ["たくさん", "たくさん"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c17", "en": "need", "cue": ["必要", "ひつよう"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c18", "en": "work", "cue": ["働く", "はたらく"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c19", "en": "still", "cue": ["まだ", "まだ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c20", "en": "many", "cue": ["多い", "おおい"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c21", "en": "never", "cue": ["決して", "けっして"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c22", "en": "say", "cue": ["言う", "いう"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c23", "en": "world", "cue": ["世界", "せかい"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c24", "en": "down", "cue": ["下へ", "したへ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c25", "en": "great", "cue": ["素晴らしい", "すばらしい"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c26", "en": "through", "cue": ["通って", "とおって"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c27", "en": "last", "cue": ["最後", "さいご"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c28", "en": "best", "cue": ["最高", "さいこう"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c29", "en": "home", "cue": ["家", "うち"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c30", "en": "look", "cue": ["見る", "みる"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c31", "en": "something", "cue": ["何か", "なにか"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c32", "en": "use", "cue": ["使う", "つかう"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c33", "en": "same", "cue": ["同じ", "おなじ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c34", "en": "part", "cue": ["部分", "ぶぶん"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c35", "en": "around", "cue": ["周り", "まわり"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c36", "en": "always", "cue": ["いつも", "いつも"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c37", "en": "better", "cue": ["より良い", "よりよい"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c38", "en": "help", "cue": ["助ける", "たすける"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c39", "en": "little", "cue": ["少し", "すこし"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c40", "en": "own", "cue": ["自分の", "じぶんの"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c41", "en": "game", "cue": ["ゲーム", "げーむ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c42", "en": "thing", "cue": ["物", "もの"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c43", "en": "give", "cue": ["あげる", "あげる"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c44", "en": "house", "cue": ["家", "いえ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c45", "en": "next", "cue": ["次", "つぎ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c46", "en": "end", "cue": ["終わり", "おわり"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c47", "en": "show", "cue": ["見せる", "みせる"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c48", "en": "team", "cue": ["チーム", "ちーむ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c49", "en": "free", "cue": ["自由", "じゆう"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c50", "en": "second", "cue": ["二番目", "にばんめ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c51", "en": "away", "cue": ["離れて", "はなれて"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c52", "en": "city", "cue": ["都市", "とし"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c53", "en": "lot", "cue": ["多く", "おおく"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c54", "en": "name", "cue": ["名前", "なまえ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c55", "en": "night", "cue": ["夜", "よる"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c56", "en": "play", "cue": ["遊ぶ", "あそぶ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c57", "en": "real", "cue": ["本当の", "ほんとうの"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c58", "en": "different", "cue": ["違う", "ちがう"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c59", "en": "set", "cue": ["設定する", "せっていする"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c60", "en": "business", "cue": ["事業", "じぎょう"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c61", "en": "care", "cue": ["世話", "せわ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c62", "en": "start", "cue": ["始める", "はじめる"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c63", "en": "anything", "cue": ["何でも", "なんでも"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c64", "en": "nothing", "cue": ["何も", "なにも"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c65", "en": "person", "cue": ["人", "ひと"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c66", "en": "change", "cue": ["変える", "かえる"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c67", "en": "enough", "cue": ["十分", "じゅうぶん"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c68", "en": "everything", "cue": ["全て", "すべて"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c69", "en": "full", "cue": ["いっぱい", "いっぱい"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c70", "en": "live", "cue": ["住む", "すむ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c71", "en": "point", "cue": ["点", "てん"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c72", "en": "bad", "cue": ["悪い", "わるい"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c73", "en": "hard", "cue": ["硬い", "かたい"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c74", "en": "mean", "cue": ["意味する", "いみする"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c75", "en": "once", "cue": ["一度", "いちど"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c76", "en": "tell", "cue": ["伝える", "つたえる"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c77", "en": "stop", "cue": ["止める", "とめる"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c78", "en": "believe", "cue": ["信じる", "しんじる"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c79", "en": "call", "cue": ["呼ぶ", "よぶ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c80", "en": "head", "cue": ["頭", "あたま"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c81", "en": "small", "cue": ["小さい", "ちいさい"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c82", "en": "side", "cue": ["側", "がわ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c83", "en": "try", "cue": ["試す", "ためす"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c84", "en": "actually", "cue": ["実は", "じつは"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c85", "en": "later", "cue": ["後で", "あとで"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c86", "en": "less", "cue": ["より少ない", "よりすくない"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c87", "en": "order", "cue": ["順序", "じゅんじょ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c88", "en": "party", "cue": ["パーティー", "ぱーてぃー"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c89", "en": "service", "cue": ["サービス", "さーびす"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c90", "en": "open", "cue": ["開く", "ひらく"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c91", "en": "everyone", "cue": ["皆", "みんな"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c92", "en": "general", "cue": ["一般的", "いっぱんてき"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c93", "en": "together", "cue": ["一緒に", "いっしょに"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c94", "en": "kind", "cue": ["種類", "しゅるい"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c95", "en": "maybe", "cue": ["たぶん", "たぶん"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c96", "en": "per", "cue": ["ごとに", "ごとに"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c97", "en": "story", "cue": ["物語", "ものがたり"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c98", "en": "news", "cue": ["ニュース", "にゅーす"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c99", "en": "able", "cue": ["できる", "できる"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c100", "en": "book", "cue": ["本", "ほん"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c101", "en": "early", "cue": ["早い", "はやい"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c102", "en": "local", "cue": ["地元", "じもと"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c103", "en": "post", "cue": ["投稿", "とうこう"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c104", "en": "thanks", "cue": ["ありがとう", "ありがとう"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c105", "en": "young", "cue": ["若い", "わかい"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c106", "en": "ago", "cue": ["前", "まえ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c107", "en": "others", "cue": ["他の人", "ほかのひと"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c108", "en": "talk", "cue": ["話す", "はなす"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c109", "en": "half", "cue": ["半分", "はんぶん"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c110", "en": "mind", "cue": ["心", "こころ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c111", "en": "body", "cue": ["体", "からだ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c112", "en": "food", "cue": ["食べ物", "たべもの"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c113", "en": "pay", "cue": ["払う", "はらう"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c114", "en": "true", "cue": ["本当", "ほんとう"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c115", "en": "almost", "cue": ["ほとんど", "ほとんど"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c116", "en": "several", "cue": ["いくつか", "いくつか"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c117", "en": "win", "cue": ["勝つ", "かつ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c118", "en": "wrong", "cue": ["間違った", "まちがった"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c119", "en": "along", "cue": ["沿って", "そって"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c120", "en": "anyone", "cue": ["誰でも", "だれでも"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c121", "en": "matter", "cue": ["事柄", "ことがら"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c122", "en": "bit", "cue": ["ちょっと", "ちょっと"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c123", "en": "friend", "cue": ["友達", "ともだち"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c124", "en": "hit", "cue": ["打つ", "うつ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c125", "en": "nice", "cue": ["素敵", "すてき"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c126", "en": "probably", "cue": ["おそらく", "おそらく"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c127", "en": "class", "cue": ["授業", "じゅぎょう"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c128", "en": "close", "cue": ["閉める", "しめる"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c129", "en": "idea", "cue": ["考え", "かんがえ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c130", "en": "past", "cue": ["過去", "かこ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c131", "en": "due", "cue": ["予定の", "よていの"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c132", "en": "happy", "cue": ["幸せ", "しあわせ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c133", "en": "move", "cue": ["動く", "うごく"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c134", "en": "question", "cue": ["質問", "しつもん"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c135", "en": "series", "cue": ["シリーズ", "しりーず"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c136", "en": "ask", "cue": ["尋ねる", "たずねる"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c137", "en": "community", "cue": ["地域社会", "ちいきしゃかい"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c138", "en": "data", "cue": ["データ", "でーた"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c139", "en": "leave", "cue": ["去る", "さる"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c140", "en": "watch", "cue": ["観る", "みる"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c141", "en": "light", "cue": ["光", "ひかり"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c142", "en": "million", "cue": ["百万", "ひゃくまん"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c143", "en": "stay", "cue": ["泊まる", "とまる"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c144", "en": "deal", "cue": ["取引", "とりひき"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c145", "en": "soon", "cue": ["すぐ", "すぐ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c146", "en": "third", "cue": ["三番目", "さんばんめ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c147", "en": "turn", "cue": ["曲がる", "まがる"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c148", "en": "whether", "cue": ["かどうか", "かどうか"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c149", "en": "among", "cue": ["の中で", "のなかで"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c150", "en": "check", "cue": ["確認する", "かくにんする"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c151", "en": "further", "cue": ["さらに", "さらに"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c152", "en": "heart", "cue": ["心臓", "しんぞう"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c153", "en": "major", "cue": ["主要な", "しゅような"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c154", "en": "behind", "cue": ["後ろ", "うしろ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c155", "en": "back", "cue": ["背中", "せなか"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c156", "en": "near", "cue": ["近く", "ちかく"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c157", "en": "quite", "cue": ["かなり", "かなり"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c158", "en": "list", "cue": ["一覧", "いちらん"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c159", "en": "ready", "cue": ["準備ができた", "じゅんびができた"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c160", "en": "former", "cue": ["前の", "まえの"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c161", "en": "type", "cue": ["タイプ", "たいぷ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c162", "en": "example", "cue": ["例", "れい"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c163", "en": "march", "cue": ["三月", "さんがつ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c164", "en": "study", "cue": ["勉強", "べんきょう"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c165", "en": "word", "cue": ["言葉", "ことば"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c166", "en": "language", "cue": ["言語", "げんご"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c167", "en": "across", "cue": ["向こう側に", "むこうがわに"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c168", "en": "himself", "cue": ["彼自身", "かれじしん"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c169", "en": "month", "cue": ["月", "つき"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c170", "en": "self", "cue": ["自己", "じこ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c171", "en": "instead", "cue": ["代わりに", "かわりに"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c172", "en": "main", "cue": ["主な", "おもな"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c173", "en": "department", "cue": ["部門", "ぶもん"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c174", "en": "energy", "cue": ["エネルギー", "えねるぎー"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c175", "en": "fight", "cue": ["戦う", "たたかう"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c176", "en": "fine", "cue": ["元気", "げんき"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c177", "en": "hear", "cue": ["聞く", "きく"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c178", "en": "listen", "cue": ["聴く", "きく"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c179", "en": "issue", "cue": ["課題", "かだい"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c180", "en": "space", "cue": ["空間", "くうかん"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c181", "en": "term", "cue": ["用語", "ようご"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c182", "en": "land", "cue": ["土地", "とち"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c183", "en": "miss", "cue": ["逃す", "のがす"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c184", "en": "site", "cue": ["サイト", "さいと"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c185", "en": "include", "cue": ["含む", "ふくむ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c186", "en": "period", "cue": ["期間", "きかん"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c187", "en": "similar", "cue": ["似ている", "にている"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c188", "en": "total", "cue": ["合計", "ごうけい"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c189", "en": "lead", "cue": ["導く", "みちびく"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c190", "en": "likely", "cue": ["ありそうな", "ありそうな"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c191", "en": "security", "cue": ["安全", "あんぜん"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c192", "en": "safe", "cue": ["無事", "ぶじ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c193", "en": "share", "cue": ["共有する", "きょうゆうする"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c194", "en": "dead", "cue": ["死んだ", "しんだ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c195", "en": "inside", "cue": ["中", "なか"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c196", "en": "private", "cue": ["私的な", "してきな"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c197", "en": "return", "cue": ["戻る", "もどる"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c198", "en": "view", "cue": ["眺め", "ながめ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c199", "en": "event", "cue": ["出来事", "できごと"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c200", "en": "hour", "cue": ["時間", "じかん"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c201", "en": "present", "cue": ["贈り物", "おくりもの"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c202", "en": "sorry", "cue": ["ごめんなさい", "ごめんなさい"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c203", "en": "wish", "cue": ["願う", "ねがう"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c204", "en": "design", "cue": ["デザイン", "でざいん"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c205", "en": "gold", "cue": ["金", "きん"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c206", "en": "king", "cue": ["王", "おう"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c207", "en": "alone", "cue": ["一人で", "ひとりで"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c208", "en": "sure", "cue": ["確かに", "たしかに"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c209", "en": "original", "cue": ["元の", "もとの"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c210", "en": "performance", "cue": ["演技", "えんぎ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c211", "en": "bill", "cue": ["請求書", "せいきゅうしょ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c212", "en": "cool", "cue": ["涼しい", "すずしい"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c213", "en": "director", "cue": ["監督", "かんとく"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c214", "en": "provide", "cue": ["提供する", "ていきょうする"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c215", "en": "offer", "cue": ["申し出る", "もうしでる"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c216", "en": "usually", "cue": ["たいてい", "たいてい"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c217", "en": "rate", "cue": ["割合", "わりあい"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c218", "en": "save", "cue": ["救う", "すくう"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c219", "en": "stand", "cue": ["立つ", "たつ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c220", "en": "stuff", "cue": ["持ち物", "もちもの"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c221", "en": "whatever", "cue": ["何であれ", "なんであれ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c222", "en": "amount", "cue": ["量", "りょう"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c223", "en": "drive", "cue": ["運転する", "うんてんする"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c224", "en": "eat", "cue": ["食べる", "たべる"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c225", "en": "fall", "cue": ["落ちる", "おちる"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c226", "en": "fast", "cue": ["速い", "はやい"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c227", "en": "picture", "cue": ["写真", "しゃしん"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c228", "en": "size", "cue": ["大きさ", "おおきさ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c229", "en": "step", "cue": ["一歩", "いっぽ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c230", "en": "page", "cue": ["ページ", "ぺーじ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c231", "en": "range", "cue": ["範囲", "はんい"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c232", "en": "trade", "cue": ["貿易", "ぼうえき"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c233", "en": "brother", "cue": ["兄弟", "きょうだい"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c234", "en": "chief", "cue": ["長", "ちょう"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c235", "en": "hate", "cue": ["嫌い", "きらい"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c236", "en": "natural", "cue": ["自然", "しぜん"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c237", "en": "vote", "cue": ["投票", "とうひょう"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c238", "en": "amazing", "cue": ["すごい", "すごい"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c239", "en": "china", "cue": ["中国", "ちゅうごく"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c240", "en": "dog", "cue": ["犬", "いぬ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c241", "en": "lord", "cue": ["領主", "りょうしゅ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c242", "en": "perhaps", "cue": ["もしかすると", "もしかすると"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c243", "en": "poor", "cue": ["貧しい", "まずしい"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c244", "en": "release", "cue": ["発売", "はつばい"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c245", "en": "situation", "cue": ["状況", "じょうきょう"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c246", "en": "website", "cue": ["ウェブサイト", "うぇぶさいと"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c247", "en": "code", "cue": ["コード", "こーど"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c248", "en": "council", "cue": ["議会", "ぎかい"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c249", "en": "cover", "cue": ["覆う", "おおう"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c250", "en": "door", "cue": ["ドア", "どあ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c251", "en": "foreign", "cue": ["外国の", "がいこくの"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c252", "en": "hair", "cue": ["髪", "かみ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c253", "en": "pick", "cue": ["選ぶ", "えらぶ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c254", "en": "race", "cue": ["競争", "きょうそう"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c255", "en": "sign", "cue": ["合図", "あいず"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c256", "en": "staff", "cue": ["スタッフ", "すたっふ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c257", "en": "walk", "cue": ["歩く", "あるく"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c258", "en": "bed", "cue": ["ベッド", "べっど"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c259", "en": "career", "cue": ["キャリア", "きゃりあ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c260", "en": "crazy", "cue": ["狂った", "くるった"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c261", "en": "figure", "cue": ["図", "ず"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c262", "en": "modern", "cue": ["現代の", "げんだいの"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c263", "en": "popular", "cue": ["人気がある", "にんきがある"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c264", "en": "earth", "cue": ["地球", "ちきゅう"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c265", "en": "towards", "cue": ["に向かって", "にむかって"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c266", "en": "pass", "cue": ["渡す", "わたす"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c267", "en": "table", "cue": ["テーブル", "てーぶる"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c268", "en": "truth", "cue": ["真実", "しんじつ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c269", "en": "ball", "cue": ["ボール", "ぼーる"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c270", "en": "build", "cue": ["建てる", "たてる"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c271", "en": "minister", "cue": ["大臣", "だいじん"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c272", "en": "note", "cue": ["メモ", "めも"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c273", "en": "piece", "cue": ["一切れ", "ひときれ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c274", "en": "recent", "cue": ["最近の", "さいきんの"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c275", "en": "married", "cue": ["結婚した", "けっこんした"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c276", "en": "pain", "cue": ["痛み", "いたみ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c277", "en": "response", "cue": ["反応", "はんのう"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c278", "en": "charge", "cue": ["料金", "りょうきん"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c279", "en": "cold", "cue": ["寒い", "さむい"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c280", "en": "eye", "cue": ["目", "め"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c281", "en": "funny", "cue": ["おもしろい", "おもしろい"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c282", "en": "limited", "cue": ["限られた", "かぎられた"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c283", "en": "store", "cue": ["店", "みせ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c284", "en": "red", "cue": ["赤い", "あかい"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c285", "en": "child", "cue": ["子供", "こども"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c286", "en": "easy", "cue": ["簡単", "かんたん"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c287", "en": "simple", "cue": ["単純", "たんじゅん"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c288", "en": "street", "cue": ["通り", "とおり"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c289", "en": "bring", "cue": ["持ってくる", "もってくる"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c290", "en": "meet", "cue": ["会う", "あう"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c291", "en": "field", "cue": ["分野", "ぶんや"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c292", "en": "hot", "cue": ["暑い", "あつい"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c293", "en": "forward", "cue": ["前へ", "まえへ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c294", "en": "model", "cue": ["モデル", "もでる"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c295", "en": "loss", "cue": ["損失", "そんしつ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c296", "en": "sleep", "cue": ["眠る", "ねむる"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c297", "en": "district", "cue": ["地区", "ちく"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c298", "en": "access", "cue": ["アクセス", "あくせす"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c299", "en": "see", "cue": ["見える", "みえる"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c300", "en": "job", "cue": ["仕事", "しごと"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c301", "en": "power", "cue": ["権力", "けんりょく"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c302", "en": "force", "cue": ["力", "ちから"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c303", "en": "level", "cue": ["水準", "すいじゅん"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c304", "en": "single", "cue": ["一つの", "ひとつの"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c305", "en": "become", "cue": ["なる", "なる"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c306", "en": "guy", "cue": ["男", "おとこ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c307", "en": "room", "cue": ["部屋", "へや"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c308", "en": "course", "cue": ["講座", "こうざ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c309", "en": "least", "cue": ["最も少ない", "もっともすくない"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c310", "en": "learn", "cue": ["学ぶ", "まなぶ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c311", "en": "top", "cue": ["頂上", "ちょうじょう"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c312", "en": "left", "cue": ["左", "ひだり"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c313", "en": "right", "cue": ["右", "みぎ"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c314", "en": "large", "cue": ["大きな", "おおきな"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-c315", "en": "big", "cue": ["大きい", "おおきい"], "kind": "cue", "why": "JMdict reverse lookup picked an unnatural or rare Japanese word; hand fix (build chat, 2026-12-13, not native-checked)"}
+{"v": 1, "id": "bank-s316", "en": "said", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s317", "en": "going", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s318", "en": "used", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s319", "en": "called", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s320", "en": "found", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s321", "en": "thought", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s322", "en": "doing", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s323", "en": "getting", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s324", "en": "trying", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s325", "en": "using", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s326", "en": "united", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s327", "en": "following", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s328", "en": "including", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s329", "en": "things", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s330", "en": "games", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s331", "en": "friends", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s332", "en": "looks", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s333", "en": "needs", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s334", "en": "wanted", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s335", "en": "saw", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s336", "en": "felt", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s337", "en": "lost", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s338", "en": "held", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s339", "en": "seems", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s340", "en": "wants", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s341", "en": "sent", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s342", "en": "giving", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s343", "en": "paid", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s344", "en": "won", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s345", "en": "saying", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s346", "en": "working", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s347", "en": "telling", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s348", "en": "seeing", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s349", "en": "starting", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s350", "en": "moving", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s351", "en": "spent", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s352", "en": "waiting", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s353", "en": "missing", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s354", "en": "included", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s355", "en": "allowed", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s356", "en": "required", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s357", "en": "running", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s358", "en": "thinking", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s359", "en": "results", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s360", "en": "books", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s361", "en": "members", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s362", "en": "eyes", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s363", "en": "parents", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s364", "en": "rights", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s365", "en": "rules", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s366", "en": "sales", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s367", "en": "products", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s368", "en": "parts", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s369", "en": "systems", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s370", "en": "services", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s371", "en": "states", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s372", "en": "terms", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s373", "en": "minutes", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s374", "en": "months", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s375", "en": "countries", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s376", "en": "means", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s377", "en": "coming", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s378", "en": "taking", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s379", "en": "children", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s380", "en": "fuck", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s381", "en": "damn", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s382", "en": "shit", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s383", "en": "sir", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s384", "en": "super", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s385", "en": "cannot", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s386", "en": "writing", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s387", "en": "longer", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}
+{"v": 1, "id": "bank-s388", "en": "years", "skip": true, "kind": "skip", "why": "inflected form or swear word; the bank probes base words"}

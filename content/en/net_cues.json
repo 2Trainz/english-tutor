@@ -1,0 +1,875 @@
+{
+ "_note": "Net clues for a Japanese speaker learning English. English clues first, then a mix, then Japanese. A clue never contains the word or its forms. Checked by tools/net_cues_check.py.",
+ "words": {
+  "w:weather": {
+   "cues": [
+    {
+     "angle": "said",
+     "lang": "en",
+     "text": "Sun, rain, snow and wind. People talk about it every day and check it before they go out."
+    },
+    {
+     "angle": "frame",
+     "lang": "en",
+     "text": "The ___ is nice today, so let's eat outside."
+    },
+    {
+     "angle": "mix",
+     "lang": "mix",
+     "text": "Before a trip, you check the 天気予報 to learn about the ___."
+    },
+    {
+     "angle": "scene",
+     "lang": "ja",
+     "text": "朝、テレビで「今日は晴れのち雨」と聞いて、傘を持って出かける。"
+    },
+    {
+     "angle": "edges",
+     "lang": "ja",
+     "text": "晴れ・くもり・雨・雪をまとめて何と言う？"
+    }
+   ]
+  },
+  "w:truth": {
+   "cues": [
+    {
+     "angle": "said",
+     "lang": "en",
+     "text": "What really happened. The opposite of a lie."
+    },
+    {
+     "angle": "frame",
+     "lang": "en",
+     "text": "Please tell me the ___. Did you eat my cake?"
+    },
+    {
+     "angle": "mix",
+     "lang": "mix",
+     "text": "The police want the 本当のこと: they want the ___."
+    },
+    {
+     "angle": "scene",
+     "lang": "ja",
+     "text": "うそをついていた友だちが、最後に「実は…」と本当のことを話す。"
+    },
+    {
+     "angle": "edges",
+     "lang": "ja",
+     "text": "「うそ」の反対。「真」の字が入る言葉。"
+    }
+   ]
+  },
+  "w:century": {
+   "cues": [
+    {
+     "angle": "said",
+     "lang": "en",
+     "text": "One hundred years."
+    },
+    {
+     "angle": "frame",
+     "lang": "en",
+     "text": "This old house was built in the 18th ___."
+    },
+    {
+     "angle": "mix",
+     "lang": "mix",
+     "text": "The year 2000 started a new 世紀, a new ___."
+    },
+    {
+     "angle": "scene",
+     "lang": "ja",
+     "text": "歴史の授業で「江戸時代は十七世紀に始まった」と習う。"
+    },
+    {
+     "angle": "edges",
+     "lang": "ja",
+     "text": "十年は decade、百年は？"
+    }
+   ]
+  },
+  "w:sell": {
+   "cues": [
+    {
+     "angle": "said",
+     "lang": "en",
+     "text": "To give something to someone and get money for it."
+    },
+    {
+     "angle": "frame",
+     "lang": "en",
+     "text": "I want to ___ my old car. Do you want to buy it?"
+    },
+    {
+     "angle": "mix",
+     "lang": "mix",
+     "text": "A shop wants to 売る things: it wants to ___ them."
+    },
+    {
+     "angle": "scene",
+     "lang": "ja",
+     "text": "フリマアプリに、もう着ない服を出品してお金にする。"
+    },
+    {
+     "angle": "edges",
+     "lang": "ja",
+     "text": "buy の反対。"
+    }
+   ]
+  },
+  "w:knowledge": {
+   "cues": [
+    {
+     "angle": "said",
+     "lang": "en",
+     "text": "All the things you know and have learned."
+    },
+    {
+     "angle": "frame",
+     "lang": "en",
+     "text": "She has a lot of ___ about old movies."
+    },
+    {
+     "angle": "mix",
+     "lang": "mix",
+     "text": "Reading books gives you 知識, ___."
+    },
+    {
+     "angle": "scene",
+     "lang": "ja",
+     "text": "クイズ番組で、物知りの人がどんな問題にも答えていく。"
+    },
+    {
+     "angle": "edges",
+     "lang": "ja",
+     "text": "know の名詞。「知っていること」全体。"
+    }
+   ]
+  },
+  "w:doubt": {
+   "cues": [
+    {
+     "angle": "said",
+     "lang": "en",
+     "text": "A feeling that something may not be true, or may not happen."
+    },
+    {
+     "angle": "frame",
+     "lang": "en",
+     "text": "I have no ___ that she will win. She is the best."
+    },
+    {
+     "angle": "mix",
+     "lang": "mix",
+     "text": "When you feel 疑い about a story, you have ___ about it."
+    },
+    {
+     "angle": "scene",
+     "lang": "ja",
+     "text": "「本当にあの人が来るのかな…」と少し信じきれない気持ち。"
+    },
+    {
+     "angle": "edges",
+     "lang": "ja",
+     "text": "「確信」の反対の気持ち。no ___ で「間違いなく」。"
+    }
+   ]
+  },
+  "w:sit": {
+   "cues": [
+    {
+     "angle": "said",
+     "lang": "en",
+     "text": "What you do on a chair. Your body goes down and you rest."
+    },
+    {
+     "angle": "frame",
+     "lang": "en",
+     "text": "Please ___ down. The doctor will see you soon."
+    },
+    {
+     "angle": "mix",
+     "lang": "mix",
+     "text": "On the train, you can 座る if there is a free seat: you can ___."
+    },
+    {
+     "angle": "scene",
+     "lang": "ja",
+     "text": "疲れて帰ってきて、ソファにどさっと腰を下ろす。"
+    },
+    {
+     "angle": "edges",
+     "lang": "ja",
+     "text": "stand の反対。"
+    }
+   ]
+  },
+  "w:challenge": {
+   "cues": [
+    {
+     "angle": "said",
+     "lang": "en",
+     "text": "Something hard that tests how good you are."
+    },
+    {
+     "angle": "frame",
+     "lang": "en",
+     "text": "Learning a new language is a big ___, but it's fun."
+    },
+    {
+     "angle": "mix",
+     "lang": "mix",
+     "text": "Climbing Mt. Fuji was a real 挑戦, a ___ for me."
+    },
+    {
+     "angle": "scene",
+     "lang": "ja",
+     "text": "初めてのマラソン。完走できるか分からないけど、やってみる。"
+    },
+    {
+     "angle": "edges",
+     "lang": "ja",
+     "text": "カタカナでもよく言う。「挑戦」。"
+    }
+   ]
+  },
+  "w:budget": {
+   "cues": [
+    {
+     "angle": "said",
+     "lang": "en",
+     "text": "The money you plan to use for something, and no more."
+    },
+    {
+     "angle": "frame",
+     "lang": "en",
+     "text": "Our ___ for the trip is 50,000 yen, so we can't stay in an expensive hotel."
+    },
+    {
+     "angle": "mix",
+     "lang": "mix",
+     "text": "The company made a 予算, a ___, for next year."
+    },
+    {
+     "angle": "scene",
+     "lang": "ja",
+     "text": "旅行の前に「全部で五万円まで」と決めて、使い道を考える。"
+    },
+    {
+     "angle": "edges",
+     "lang": "ja",
+     "text": "お金の計画。「予算」。"
+    }
+   ]
+  },
+  "w:rise": {
+   "cues": [
+    {
+     "angle": "said",
+     "lang": "en",
+     "text": "To go up. The sun does it every morning."
+    },
+    {
+     "angle": "frame",
+     "lang": "en",
+     "text": "Prices ___ every year, but my pay doesn't."
+    },
+    {
+     "angle": "mix",
+     "lang": "mix",
+     "text": "In the morning the sun 昇る: it begins to ___."
+    },
+    {
+     "angle": "scene",
+     "lang": "ja",
+     "text": "初日の出を見に行って、海の向こうから太陽が上がってくるのを待つ。"
+    },
+    {
+     "angle": "edges",
+     "lang": "ja",
+     "text": "fall の反対。go up とほぼ同じ。"
+    }
+   ]
+  },
+  "w:dangerous": {
+   "cues": [
+    {
+     "angle": "said",
+     "lang": "en",
+     "text": "Not safe. It can hurt you or kill you."
+    },
+    {
+     "angle": "frame",
+     "lang": "en",
+     "text": "Don't swim here. The water is very ___."
+    },
+    {
+     "angle": "mix",
+     "lang": "mix",
+     "text": "Driving fast in snow is 危ない, very ___."
+    },
+    {
+     "angle": "scene",
+     "lang": "ja",
+     "text": "工事現場の前に「立入禁止」の看板。近づくとけがをするかもしれない。"
+    },
+    {
+     "angle": "edges",
+     "lang": "ja",
+     "text": "safe の反対。danger の形容詞。"
+    }
+   ]
+  },
+  "w:prevent": {
+   "cues": [
+    {
+     "angle": "said",
+     "lang": "en",
+     "text": "To stop something bad before it happens."
+    },
+    {
+     "angle": "frame",
+     "lang": "en",
+     "text": "Washing your hands can ___ a cold."
+    },
+    {
+     "angle": "mix",
+     "lang": "mix",
+     "text": "Doctors want to 防ぐ the illness, to ___ it."
+    },
+    {
+     "angle": "scene",
+     "lang": "ja",
+     "text": "火事にならないように、寝る前にストーブの火を必ず消す。"
+    },
+    {
+     "angle": "edges",
+     "lang": "ja",
+     "text": "「予防」の「防」。stop よりかたい言い方。"
+    }
+   ]
+  },
+  "w:impossible": {
+   "cues": [
+    {
+     "angle": "said",
+     "lang": "en",
+     "text": "It can never happen. Nobody can do it."
+    },
+    {
+     "angle": "frame",
+     "lang": "en",
+     "text": "It's ___ to finish all this work in one hour."
+    },
+    {
+     "angle": "mix",
+     "lang": "mix",
+     "text": "To fly like a bird is 不可能: it is ___ for people."
+    },
+    {
+     "angle": "scene",
+     "lang": "ja",
+     "text": "山のような宿題を前に「これを一晩で終わらせるなんて無理だ」と思う。"
+    },
+    {
+     "angle": "edges",
+     "lang": "ja",
+     "text": "possible の反対。"
+    }
+   ]
+  },
+  "w:proud": {
+   "cues": [
+    {
+     "angle": "said",
+     "lang": "en",
+     "text": "How you feel when you or your family did something good."
+    },
+    {
+     "angle": "frame",
+     "lang": "en",
+     "text": "My mother was so ___ of me when I passed the test."
+    },
+    {
+     "angle": "mix",
+     "lang": "mix",
+     "text": "Parents feel 誇り when their child wins: they feel ___."
+    },
+    {
+     "angle": "scene",
+     "lang": "ja",
+     "text": "子どもの卒業式で、親が胸を張ってうれしそうにしている。"
+    },
+    {
+     "angle": "edges",
+     "lang": "ja",
+     "text": "be ___ of ... で「…を誇りに思う」。"
+    }
+   ]
+  },
+  "w:surprise": {
+   "cues": [
+    {
+     "angle": "said",
+     "lang": "en",
+     "text": "Something you didn't think would happen. It can also be a secret party."
+    },
+    {
+     "angle": "frame",
+     "lang": "en",
+     "text": "We have a ___ for you! Close your eyes."
+    },
+    {
+     "angle": "mix",
+     "lang": "mix",
+     "text": "His visit was a big 驚き, a big ___."
+    },
+    {
+     "angle": "scene",
+     "lang": "ja",
+     "text": "誕生日に部屋に入ると、電気がついて「おめでとう！」と友だちが飛び出してくる。"
+    },
+    {
+     "angle": "edges",
+     "lang": "ja",
+     "text": "カタカナでも言う。「〇〇パーティー」。"
+    }
+   ]
+  },
+  "w:honest": {
+   "cues": [
+    {
+     "angle": "said",
+     "lang": "en",
+     "text": "A person who never lies and tells you what they really think."
+    },
+    {
+     "angle": "frame",
+     "lang": "en",
+     "text": "To be ___, I didn't like the movie."
+    },
+    {
+     "angle": "mix",
+     "lang": "mix",
+     "text": "He is a 正直な man: he is ___."
+    },
+    {
+     "angle": "scene",
+     "lang": "ja",
+     "text": "落とした財布を拾った人が、中身をそのまま交番に届ける。"
+    },
+    {
+     "angle": "edges",
+     "lang": "ja",
+     "text": "うそをつかない人。To be ___ で「正直に言うと」。"
+    }
+   ]
+  },
+  "w:rain": {
+   "cues": [
+    {
+     "angle": "said",
+     "lang": "en",
+     "text": "Water that falls from the sky."
+    },
+    {
+     "angle": "frame",
+     "lang": "en",
+     "text": "Take an umbrella. It's going to ___ this afternoon."
+    },
+    {
+     "angle": "mix",
+     "lang": "mix",
+     "text": "In June there is a lot of 雨, a lot of ___."
+    },
+    {
+     "angle": "scene",
+     "lang": "ja",
+     "text": "梅雨の時期、毎日しとしと空から水が落ちてくる。"
+    },
+    {
+     "angle": "edges",
+     "lang": "ja",
+     "text": "snow、wind の仲間。"
+    }
+   ]
+  },
+  "w:tired": {
+   "cues": [
+    {
+     "angle": "said",
+     "lang": "en",
+     "text": "How you feel after a long day of work. You want to sleep."
+    },
+    {
+     "angle": "frame",
+     "lang": "en",
+     "text": "I'm so ___. I worked for twelve hours today."
+    },
+    {
+     "angle": "mix",
+     "lang": "mix",
+     "text": "After the game I was 疲れた, very ___."
+    },
+    {
+     "angle": "scene",
+     "lang": "ja",
+     "text": "残業のあと、電車の中でうとうとしてしまう。"
+    },
+    {
+     "angle": "edges",
+     "lang": "ja",
+     "text": "「疲れた」。sleepy と少し違う。"
+    }
+   ]
+  },
+  "w:leg": {
+   "cues": [
+    {
+     "angle": "said",
+     "lang": "en",
+     "text": "One of the two long parts of your body that you walk on."
+    },
+    {
+     "angle": "frame",
+     "lang": "en",
+     "text": "I hurt my ___ playing soccer, so I can't run."
+    },
+    {
+     "angle": "mix",
+     "lang": "mix",
+     "text": "A table has four 脚, four ___s."
+    },
+    {
+     "angle": "scene",
+     "lang": "ja",
+     "text": "サッカーで転んで、ひざから下が痛くて歩けない。"
+    },
+    {
+     "angle": "edges",
+     "lang": "ja",
+     "text": "arm の下の方の仲間。foot は足首から先。"
+    }
+   ]
+  },
+  "w:bird": {
+   "cues": [
+    {
+     "angle": "said",
+     "lang": "en",
+     "text": "An animal with wings. Most of them can fly and sing."
+    },
+    {
+     "angle": "frame",
+     "lang": "en",
+     "text": "A small ___ is singing in the tree."
+    },
+    {
+     "angle": "mix",
+     "lang": "mix",
+     "text": "A 鳥 can fly: it is a ___."
+    },
+    {
+     "angle": "scene",
+     "lang": "ja",
+     "text": "朝、窓の外でスズメがチュンチュン鳴いている。"
+    },
+    {
+     "angle": "edges",
+     "lang": "ja",
+     "text": "「鳥」。"
+    }
+   ]
+  },
+  "w:novel": {
+   "cues": [
+    {
+     "angle": "said",
+     "lang": "en",
+     "text": "A long story in a book. The people and the events are made up."
+    },
+    {
+     "angle": "frame",
+     "lang": "en",
+     "text": "She wrote her first ___ when she was twenty."
+    },
+    {
+     "angle": "mix",
+     "lang": "mix",
+     "text": "Murakami writes 小説, long ___s."
+    },
+    {
+     "angle": "scene",
+     "lang": "ja",
+     "text": "本屋の文学コーナーで、好きな作家の新しい長い物語を買う。"
+    },
+    {
+     "angle": "edges",
+     "lang": "ja",
+     "text": "「小説」。story より長い本。"
+    }
+   ]
+  },
+  "w:careful": {
+   "cues": [
+    {
+     "angle": "said",
+     "lang": "en",
+     "text": "Thinking about what you do so that nothing bad happens."
+    },
+    {
+     "angle": "frame",
+     "lang": "en",
+     "text": "Be ___! The road is wet."
+    },
+    {
+     "angle": "mix",
+     "lang": "mix",
+     "text": "Be 気をつけて with the hot water: be ___."
+    },
+    {
+     "angle": "scene",
+     "lang": "ja",
+     "text": "割れやすいグラスを、ゆっくり両手で運ぶ。"
+    },
+    {
+     "angle": "edges",
+     "lang": "ja",
+     "text": "「気をつけて」。care の形容詞。"
+    }
+   ]
+  },
+  "w:warning": {
+   "cues": [
+    {
+     "angle": "said",
+     "lang": "en",
+     "text": "Words that tell you about danger before it comes."
+    },
+    {
+     "angle": "frame",
+     "lang": "en",
+     "text": "There was a storm ___ on TV, so we stayed home."
+    },
+    {
+     "angle": "mix",
+     "lang": "mix",
+     "text": "The sign was a 警告, a ___: \"Do not enter\"."
+    },
+    {
+     "angle": "scene",
+     "lang": "ja",
+     "text": "スマホが鳴って「大雨に注意してください」と知らせが来る。"
+    },
+    {
+     "angle": "edges",
+     "lang": "ja",
+     "text": "「警告」。warn の名詞。"
+    }
+   ]
+  },
+  "w:rent": {
+   "cues": [
+    {
+     "angle": "said",
+     "lang": "en",
+     "text": "The money you pay every month to live in a home that is not yours."
+    },
+    {
+     "angle": "frame",
+     "lang": "en",
+     "text": "The ___ for my apartment is 80,000 yen a month."
+    },
+    {
+     "angle": "mix",
+     "lang": "mix",
+     "text": "Every month I pay 家賃, the ___."
+    },
+    {
+     "angle": "scene",
+     "lang": "ja",
+     "text": "月末に、アパートの大家さんに部屋代を振り込む。"
+    },
+    {
+     "angle": "edges",
+     "lang": "ja",
+     "text": "「家賃」。動詞なら「借りる」（車を借りる など）。"
+    }
+   ]
+  },
+  "w:breath": {
+   "cues": [
+    {
+     "angle": "said",
+     "lang": "en",
+     "text": "The air that goes in and out of your body through your nose and mouth."
+    },
+    {
+     "angle": "frame",
+     "lang": "en",
+     "text": "Take a deep ___ and relax."
+    },
+    {
+     "angle": "mix",
+     "lang": "mix",
+     "text": "After running I was out of 息, out of ___."
+    },
+    {
+     "angle": "scene",
+     "lang": "ja",
+     "text": "階段を駆け上がって、はあはあと肩で息をする。"
+    },
+    {
+     "angle": "edges",
+     "lang": "ja",
+     "text": "「息」。動詞の形は最後に e が付く。"
+    }
+   ]
+  },
+  "w:destroy": {
+   "cues": [
+    {
+     "angle": "said",
+     "lang": "en",
+     "text": "To break something so badly that it can't be fixed."
+    },
+    {
+     "angle": "frame",
+     "lang": "en",
+     "text": "The big storm ___ed many houses."
+    },
+    {
+     "angle": "mix",
+     "lang": "mix",
+     "text": "The fire 破壊した the old building: it ___ed it."
+    },
+    {
+     "angle": "scene",
+     "lang": "ja",
+     "text": "怪獣映画で、街のビルが次々とこなごなになる。"
+    },
+    {
+     "angle": "edges",
+     "lang": "ja",
+     "text": "「破壊する」。build の反対。"
+    }
+   ]
+  },
+  "w:soldier": {
+   "cues": [
+    {
+     "angle": "said",
+     "lang": "en",
+     "text": "A person who works in the army and fights in wars."
+    },
+    {
+     "angle": "frame",
+     "lang": "en",
+     "text": "The young ___ went home after the war."
+    },
+    {
+     "angle": "mix",
+     "lang": "mix",
+     "text": "A 兵士 is a ___."
+    },
+    {
+     "angle": "scene",
+     "lang": "ja",
+     "text": "戦争映画で、軍服を着た若い人たちが行進している。"
+    },
+    {
+     "angle": "edges",
+     "lang": "ja",
+     "text": "「兵士」。army の一人。"
+    }
+   ]
+  },
+  "w:arrival": {
+   "cues": [
+    {
+     "angle": "said",
+     "lang": "en",
+     "text": "When you get to a place at the end of a trip."
+    },
+    {
+     "angle": "frame",
+     "lang": "en",
+     "text": "Our ___ time in Osaka is 3:15."
+    },
+    {
+     "angle": "mix",
+     "lang": "mix",
+     "text": "At the airport, look for the 到着 board, the ___ board."
+    },
+    {
+     "angle": "scene",
+     "lang": "ja",
+     "text": "空港の電光掲示板で、飛行機が何時に着くか確かめる。"
+    },
+    {
+     "angle": "edges",
+     "lang": "ja",
+     "text": "「到着」。departure の反対。arrive の名詞。"
+    }
+   ]
+  },
+  "w:flower": {
+   "cues": [
+    {
+     "angle": "said",
+     "lang": "en",
+     "text": "The beautiful, colored part of a plant. People give them as a present."
+    },
+    {
+     "angle": "frame",
+     "lang": "en",
+     "text": "He gave her red ___s on her birthday."
+    },
+    {
+     "angle": "mix",
+     "lang": "mix",
+     "text": "In spring the 花 come out: the ___s open."
+    },
+    {
+     "angle": "scene",
+     "lang": "ja",
+     "text": "母の日にカーネーションを買って渡す。"
+    },
+    {
+     "angle": "edges",
+     "lang": "ja",
+     "text": "「花」。"
+    }
+   ]
+  },
+  "w:pray": {
+   "cues": [
+    {
+     "angle": "said",
+     "lang": "en",
+     "text": "To talk to God, or to wish very hard for something."
+    },
+    {
+     "angle": "frame",
+     "lang": "en",
+     "text": "We ___ for rain because the fields are dry."
+    },
+    {
+     "angle": "mix",
+     "lang": "mix",
+     "text": "At the shrine, people 祈る: they ___."
+    },
+    {
+     "angle": "scene",
+     "lang": "ja",
+     "text": "初詣で手を合わせて、今年もいい年になるようにお願いする。"
+    },
+    {
+     "angle": "edges",
+     "lang": "ja",
+     "text": "「祈る」。play と音が似ている。"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,9 @@
+{"_note": "An example. Copy to data/learners/<learner>/en/plans/<YYYY-MM-DD>a.plan.json and edit. Plans run in filename order.",
+ "priority": "音のちがい（r と l）を耳でつかむ",
+ "why": "前回のマップで r/l のペアが半分ほどだったから",
+ "steps": [
+  {"tool": "warm", "minutes": 4, "why": "まず耳と口をあたためる", "args": {"n": 5}},
+  {"tool": "net", "minutes": 8, "why": "pray / play のように r と l がまぎれる単語を思い出す", "args": {"words": ["w:pray", "w:rain", "w:arrival", "w:flower", "w:leg"]}},
+  {"tool": "ear", "minutes": 3, "why": "知っている単語だけの文法の質問"},
+  {"tool": "review", "minutes": 5},
+  {"tool": "chat", "minutes": 10, "why": "今日の r と l について、チャットで話しましょう"}]}

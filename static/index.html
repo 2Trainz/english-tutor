@@ -1,5 +1,5 @@
 <!doctype html><html lang="ja"><head><meta charset="utf-8"><title>英語チューター</title>
-<link rel="stylesheet" href="/static/style.css"><script src="/static/common.js"></script></head>
+<link rel="stylesheet" href="/static/style.css"><script src="/static/common.js"></script><script src="/static/day.js"></script></head>
 <body><header><b>英語チューター</b>
 <a href="#today" data-t="today">今日</a><a href="#quick" data-t="quick">クイック質問</a><a href="#hearsay" data-t="hearsay">聞いて言う</a>
 <a href="#read" data-t="read">読む</a><a href="#words" data-t="words">単語</a><a href="/probe">マップ</a><span class="sp"></span><span id="st" class="mute small"></span></header>
@@ -24,20 +24,8 @@ async function health() {
   document.getElementById('st').textContent = bits.join(' · ');
 }
 
-// 今日: the day in order — pending map first, then quick questions, then hear & say.
-async function today() {
-  const s = await api('/api/state');
-  const ev = s.summary || {};
-  const steps = [];
-  if (s.pending.length) steps.push(`<li><a href="/probe?brief=${s.pending[0].id}">${esc(s.pending[0].title)}</a> <span class="mute small">（マップ・約25分）</span></li>`);
-  steps.push(`<li><a href="#quick">クイック質問</a> <span class="mute small">（耳で はい／いいえ、5分）</span></li>`);
-  steps.push(`<li><a href="#hearsay">聞いて言う</a> <span class="mute small">（文をまねする、5分）</span></li>`);
-  const hc = s.hear_curve, rc = s.read_curve;
-  const curve = (c, name) => c.n >= 8 ? `<p>${name}：上位 <b>${c.edge}</b> 語あたりで半分 <span class="mute small">（${c.n}回の記録から）</span></p>` : `<p class="mute">${name}：まだ記録が少ないです（${c.n}回）</p>`;
-  M.innerHTML = `<div class="card"><h1>今日</h1><ol>${steps.join('')}</ol></div>
-    <div class="card"><h2>いまの見立て</h2>${curve(hc, '聞く')}${curve(rc, '読む')}
-    <p class="mute small">記録 ${ev.evidence ?? 0} 件 · 単語バンク ${s.bank.n} 語</p></div>`;
-}
+// 今日: the day runner lives in day.js (plans, Net, grammar questions, review).
+async function today() { return dayToday(); }
 
 // クイック質問: a yes/no question by ear. → yes, ← no, ↓ don't know, Space replay.
 async function quick() {

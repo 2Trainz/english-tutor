@@ -1,0 +1,6 @@
+{"_note": "Where a word sits for the learner, asked after each Net word. key = the key pressed; pile = what the record keeps.",
+ "question": "この単語は、いまのあなたにとって？",
+ "tokens": [
+  {"key": "1", "label": "自分のもの（すぐ使える）", "pile": "out"},
+  {"key": "2", "label": "見たことはある", "pile": "middle"},
+  {"key": "3", "label": "初めて", "pile": "far"}]}

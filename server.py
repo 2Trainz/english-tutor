@@ -10,7 +10,7 @@ from urllib.parse import urlparse, parse_qs
 ROOT = os.path.dirname(os.path.abspath(__file__))
 if ROOT not in sys.path:
     sys.path.insert(0, ROOT)  # -I leaves the script's folder off the path
-import bands, picture, probe, speech  # noqa: E402
+import bands, day, picture, probe, speech  # noqa: E402
 
 PORT = int(os.environ.get("ET_PORT", "7230"))
 OLLAMA = os.environ.get("ET_OLLAMA", "http://127.0.0.1:11434")
@@ -309,6 +309,9 @@ class H(BaseHTTPRequestHandler):
                 if not wav:
                     return self._send(503, {"error": "no voice here", "fallback": "browser"})
                 return self._send(200, raw=wav, ctype="audio/wav")
+            r = day.get(path, qs, learner)
+            if r:
+                return self._send(*r)
             return self._send(404, {"error": "not found"})
         except KeyError as e:
             return self._send(404, {"error": "missing: %s" % e})
@@ -355,6 +358,9 @@ class H(BaseHTTPRequestHandler):
             if path in ("/api/log", "/api/clientlog"):
                 events(learner, {"kind": path.rsplit("/", 1)[1], **{k: v for k, v in d.items() if k != "learner"}})
                 return self._send(200, {"ok": True})
+            r = day.post(path, d, learner, speech.hear, lemma)
+            if r:
+                return self._send(*r)
             return self._send(404, {"error": "not found"})
         except KeyError as e:
             return self._send(404, {"error": "missing: %s" % e})

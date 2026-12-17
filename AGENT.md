@@ -34,3 +34,45 @@ for spoken answers) and the prediction check (Brier, surprises).
 - If the learner says the listener misheard them, that answer is marked `self_report` and left out of
   the check. Don't argue with it.
 - Write what you conclude as a pattern or estimate with its evidence, not as a fact.
+
+## The day: writing a lesson plan
+
+The 今日 screen runs a plan you write; with no plan it runs a fixed order (hear & say, quick
+questions, Net, review). Before writing one, read the last returns:
+`data/learners/<learner>/en/plans/*.return.md` (the learner's own notes come first in each).
+
+Save a plan as `data/learners/<learner>/en/plans/<YYYY-MM-DD><letter>.plan.json`. Plans run in
+filename order; the first one with an unfinished step is the active one. Set `"retired": true` to
+drop one. An example is in `content/en/plans/example.plan.json`.
+
+```json
+{"priority": "shown as 今日のねらい (Japanese)", "why": "for you, echoed in the return",
+ "steps": [{"tool": "warm|ear|net|review|map|chat", "title": "optional", "minutes": 6,
+            "why": "shown under the step title (Japanese)", "args": {}}]}
+```
+
+| tool | what it is | args | done when |
+|---|---|---|---|
+| warm | 聞いて言う: hear a sentence, say it back | `n`, `sentences[{id,en,ja}]`, `hearings` | ended |
+| ear | クイック質問: grammar yes/no by ear | — (count follows minutes) | ended |
+| net | 思い出す: say the English word the clues point to | `words` (≤40 ids like `w:rain`), `cues` {id: [...]}, `angles` | every word placed |
+| review | 復習: hear a due word, check yourself | — | 80% of its minutes, or nothing due |
+| map | a map brief | `brief` | the brief's result exists |
+| chat | happens in the chat with you | — | the learner presses チャットで完了 |
+
+The program writes `<id>.result.json` and `<id>.return.md` beside the plan. A step cut short comes
+back next time. Unknown tools are skipped, never blocking.
+
+**Net clues** live in `content/en/net_cues.json`, or in a step's `args.cues`. Each word gets clues at
+three distances: English (`said`: a plain description; `frame`: a sentence with ___), a `mix` line
+(English with one Japanese word), then Japanese (`scene`, `edges`). They show in that order, then the
+first letter, then the length. A clue never contains the word or its forms. Keep English clue words
+common. Run `python -I tools/check_content.py` after writing clues.
+
+**Grammar quick questions** live in `content/en/syntax_questions.json`: an English statement, then a
+yes/no question whose answer turns on the grammar, not on world knowledge. Never a negative or tag
+question (はい to 「〜ないですか」 means English "No"). `point`, `ja` and `why` are Japanese. A
+question is asked only when every content word is one the learner likely knows by ear: in the
+learner's record as known, a katakana loan, within the common rank (2000 until the hearing curve has
+8 answers), in `new`, or heard in both halves. Levels open when 5 of the last 6 at the level below were
+right.

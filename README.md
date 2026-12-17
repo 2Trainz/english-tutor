@@ -58,7 +58,22 @@ Add `?dry=1` to a page address to try things without writing to the learner's re
 
 ## What's in it
 
-- **今日 (Today)**: the day in order. A waiting map first, then quick questions, then hear-and-say.
+- **今日 (Today)**: runs the day. If the tutor chat (the cloud model) has written a lesson plan, its steps run
+  in order with its aim and reasons shown; otherwise a fixed order runs: 聞いて言う, クイック質問, 思い出す,
+  復習. A time dial (− 短く / + 長く) fits the day to the minutes you have. Each step can be ended early
+  (it comes back next time) and has a ✎ メモ button for notes to the tutor. The program writes a return
+  file per plan for the tutor chat to read. Plan format: `AGENT.md`.
+  - **思い出す (Net)**: clues for one English word, English first, then mixed, then Japanese, then the first
+    letter and its length. Say it (Space), or several words; N next clue, 1 warm, 2 cold, G tell me, T type.
+    Then place it: 1 自分のもの, 2 見たことはある, 3 初めて. K if the listener misheard you, J if it didn't
+    really come. 30 starter words in `content/en/net_cues.json`.
+  - **クイック質問 (grammar)**: an English statement and a yes/no question, heard, not shown; the answer
+    turns on the grammar (who did what, passive, tense, relative clauses…). → はい, ← いいえ, ↓ わからない,
+    Space again. The answer screen shows the sentence, Japanese, the point and why, and word chips: click a
+    word you didn't know and it goes to review. Only questions made of words you likely know are asked.
+    Never negative questions (はい／いいえ work the other way). 45 questions in three levels.
+  - **復習 (review)**: words you were told in Net, placed as new, or marked in quick questions. Hear it, 1 knew,
+    2 didn't; a known word comes back later each time.
 - **マップ (Map), `/probe`**: a measured sitting written as a *brief* by the cloud model. Each part has a
   format, the words to draw from, and what the model expects to happen and why. At the end the page
   shows the learner's edge (the frequency rank where they know about half), the expectations against
@@ -92,14 +107,21 @@ Not run on Windows yet:
 - `Start English Tutor.cmd`
 - the pages in Chrome
 
+The day runner (Dec 17: lesson plans, Net, grammar quick questions, review) has been run only in the
+cloud: `tools\check.py` walks a plan through every step over HTTP, and a scripted browser runs a whole
+day with typed answers. Not run anywhere yet: the day with a real microphone, Net answers through the
+listener, and the Windows voice reading the grammar questions.
+
 The Japanese meanings in the word bank come from a dictionary plus 387 hand fixes; they haven't been
-checked by a native speaker. The same goes for the Japanese in the questions and sentences.
+checked by a native speaker. The same goes for the Japanese in the questions, sentences, Net clues and
+grammar explanations.
 
 ## Not mirrored yet
 
-The Japanese tutor has more than this. Not built here yet: Talk (conversation with the local AI),
-lessons and gist reading, story packs, drills with reverse direction, spaced review, the whiteboard,
-the listener-check items, and the four-step meaning ladder in the map's results. The core (record,
+The Japanese tutor has more than this. Not built here yet: Talk (conversation with the local AI and
+fluency measures), story packs and graded texts, picture-book pages, lessons and gist reading, the
+"Where am I?" check, recall from Japanese, the tray icon and backups, the whiteboard, the listener-check
+items, and the four-step meaning ladder in the map's results. The core (record,
 estimate, briefs) is built so these can be added on top.
 
 ## Licence

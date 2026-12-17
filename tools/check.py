@@ -5,7 +5,7 @@ import json, math, os, random, shutil, subprocess, sys, time, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
-import bands, probe  # noqa: E402
+import bands, day, probe  # noqa: E402
 
 # A pipe on Windows uses the ANSI code page (cp1252), which has no Japanese: escape, don't crash.
 sys.stdout.reconfigure(errors="backslashreplace")
@@ -152,12 +152,74 @@ try:
         ok(False, "bad learner name refused")
     except Exception:
         ok(True, "bad learner name refused")
+
+    # --- the day: Today, a plan, Net, grammar quick questions, review ---
+    t = call("/api/today", {"budget": 30})
+    ok([b["id"] for b in t["blocks"]][:3] == ["warm", "ear", "net"], "today without a plan: %s" % [b["id"] for b in t["blocks"]])
+    t = call("/api/today", {"budget": 6})
+    ok(sum(b["minutes"] for b in t["blocks"]) <= 6.01 and t["dropped"], "the dial fits 6 minutes: %s, dropped %s" % ([(b["id"], b["minutes"]) for b in t["blocks"]], t["dropped"]))
+    j = call("/api/net/judge", {"w": "w:weather", "typed": "climate, weather"})
+    ok(j["verdict"] == "in_list", "net: weather in a list -> in_list")
+    ok(call("/api/net/judge", {"w": "w:weather", "typed": "Weather."})["verdict"] == "hit", "net: weather alone -> hit")
+    ok(call("/api/net/judge", {"w": "w:pray", "typed": "play"})["verdict"] == "near", "net: play for pray -> near (r/l)")
+    ok(call("/api/net/judge", {"w": "w:rain", "typed": "あめ"})["japanese"], "net: Japanese answer noticed")
+    ok(len(call("/api/net/judge", {"w": "w:rain", "typed": "x" * 30000})["heard"]) <= 200, "net: a long typed answer is cut to 200")
+    pd = os.path.join(ROOT, "data", "learners", L, "en", "plans")
+    os.makedirs(pd, exist_ok=True)
+    with open(os.path.join(pd, "p1.plan.json"), "w", encoding="utf-8") as f:
+        json.dump({"priority": "test", "steps": [{"tool": "net", "minutes": 4, "args": {"words": ["w:rain", "w:bird"]}},
+                                                 {"tool": "ear", "minutes": 3}, {"tool": "nope"},
+                                                 {"tool": "chat", "why": "talk"}]}, f)
+    t = call("/api/today", {"budget": 30})
+    ok(t.get("plan", {}).get("id") == "p1" and [b["id"] for b in t["blocks"]] == ["net", "ear", "chat"], "plan p1 drives today")
+    ok([x["w"] for x in t["blocks"][0]["net"]] == ["w:rain", "w:bird"], "net words from the plan")
+    ok([c["lang"] for c in t["blocks"][0]["net"][0]["cues"]][:3] == ["en", "en", "mix"], "net clues start in English")
+    mk = lambda step, ph, **k: call("/api/day/mark", dict({"block": "x", "phase": ph, "plan": "p1", "step": step, "minutes": 1}, **k))
+    mk(0, "start")
+    ok(call("/api/net/save", {"w": "w:rain", "place": "1", "came": 0, "plan": "p1", "step": 0})["ok"], "net row saved")
+    mk(0, "end")
+    t = call("/api/today", {"budget": 30})
+    ok(t["blocks"][0]["id"] == "net" and [x["w"] for x in t["blocks"][0]["net"]] == ["w:bird"], "net step stays open until every word is placed")
+    call("/api/net/save", {"w": "w:bird", "place": "3", "told": True, "plan": "p1", "step": 0})
+    mk(0, "end")
+    ok(call("/api/today", {"budget": 30})["blocks"][0]["id"] == "ear", "net step done once all are placed")
+    ok(any(x["w"] == "w:bird" for x in call("/api/review/due")["due"]), "a told word goes to review")
+    try:
+        call("/api/net/save", {"w": "w:bird", "place": "9"})
+        ok(False, "net save without a place refused")
+    except Exception:
+        ok(True, "net save without a place refused")
+    qp = call("/api/quick/plan", {"n": 8})
+    ok(qp["level"] == 1 and len(qp["items"]) == 8 and all(i["level"] == 1 for i in qp["items"]), "quick: 8 level-1 grammar questions")
+    ok(all(not i["question"].lower().startswith(("isn't", "aren't", "don't", "doesn't", "didn't")) for i in qp["items"]), "quick: no negative questions")
+    ok(all(not w["base"] for i in qp["items"] for w in i["words"] if w["s"] in ("Ken", "Mary", "Tom", "Anna", "Lisa", "Mike", "Ben")), "quick: names get no word chip")
+    rows = [{"q": i["id"], "ans": "yes" if i["a"] else "no", "ms": 2000} for i in qp["items"][:6]]
+    call("/api/quick/save", {"rows": rows})
+    ok(call("/api/quick/plan", {"n": 8})["level"] == 2, "quick: 6 of 6 right opens level 2")
+    call("/api/quick/save", {"rows": [{"q": qp["items"][6]["id"], "ans": "idk", "unknown": ["car"]}]})
+    ok(any(x["w"] == "w:car" for x in call("/api/review/due")["due"]), "quick: a word marked unknown goes to review")
+    call("/api/day/mark", {"block": "ear", "phase": "start", "plan": "p1", "step": 1})
+    call("/api/quick/save", {"rows": [{"q": qp["items"][7]["id"], "ans": "idk"}]})
+    mk(1, "end")
+    mk(3, "end")
+    ok(call("/api/today", {"budget": 30})["blocks"][0]["id"] == "chat", "chat stays open until 'done in chat'")
+    call("/api/note", {"text": "the r and l clue was hard", "plan": "p1", "step": 0, "block": "net"})
+    mk(3, "end", chat_done=True)
+    ret = open(os.path.join(pd, "p1.return.md"), encoding="utf-8").read()
+    want = ["steps ended: 3 of 3", "rain: came at clue 0", "the r and l clue", "syntax: ", "unknown tool"]
+    ok(all(x in ret for x in want), "return file for the tutor chat" + "".join(" (missing: %s)" % x for x in want if x not in ret))
+    ok("plan" not in call("/api/today", {"budget": 30}), "a finished plan stops driving today")
+    r = call("/api/review/save", {"w": "w:car", "ans": "knew", "ms": 3000})
+    ok(r["ok"] and r["due"] > day.day_of(), "review: knew it -> due later (%s)" % r["due"])
+    cc = subprocess.run([sys.executable, "-I", os.path.join(ROOT, "tools", "check_content.py")], capture_output=True, text=True,
+                        encoding="utf-8", errors="replace")
+    ok(cc.returncode == 0, "Net clues and grammar questions pass their content check")
 finally:
     srv.terminate()
     err = srv.stderr.read().decode("utf-8", "replace")
     if err.strip():
         print("server stderr:\n" + err[-2000:])
-    shutil.rmtree(os.path.join(ROOT, "data", "learners", L), ignore_errors=True)
+    if not os.environ.get("ET_KEEP"): shutil.rmtree(os.path.join(ROOT, "data", "learners", L), ignore_errors=True)
 
 print("\n%d failed" % len(FAILS) if FAILS else "\nall passed")
 sys.exit(1 if FAILS else 0)

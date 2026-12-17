@@ -1,0 +1,551 @@
+{
+ "_note": "Grammar quick questions for a Japanese speaker learning English. q = an English statement, then a yes/no question about it; a = the answer. No negative or tag questions: in Japanese, はい to a negative question means the opposite of English Yes. point/ja/why are shown to the learner in Japanese. new = words allowed even if the learner may not know them (names, and the grammar word itself). Checked by tools/check_quick.py.",
+ "gloss": {
+  "call": "電話する",
+  "watch": "見る",
+  "help": "手伝う",
+  "use": "使う",
+  "make": "させる／作る",
+  "stop": "やめる",
+  "forget": "忘れる",
+  "remember": "覚えている",
+  "wish": "〜ならいいのに",
+  "ask": "頼む／聞く",
+  "break": "割る",
+  "bite": "かむ",
+  "put": "置く",
+  "leave": "出る",
+  "rich": "お金持ち",
+  "tall": "背が高い",
+  "old": "年上の",
+  "heavy": "重い",
+  "carry": "運ぶ",
+  "meet": "会う",
+  "practice": "練習する",
+  "boring": "退屈な",
+  "class": "クラス",
+  "language": "言語",
+  "station": "駅"
+ },
+ "questions": [
+  {
+   "id": "e001",
+   "q": "The cat is watching the dog. Is the dog watching the cat?",
+   "a": false,
+   "level": 1,
+   "point": "語順：だれが だれを",
+   "ja": "ネコが犬を見ています。犬はネコを見ていますか。",
+   "why": "英語は「する人 → する → される人」の順。助詞がないので、順番が意味を決めます。",
+   "new": []
+  },
+  {
+   "id": "e002",
+   "q": "Ken called Mary. Did Mary call Ken?",
+   "a": false,
+   "level": 1,
+   "point": "語順：だれが だれに",
+   "ja": "ケンがメアリーに電話しました。メアリーがケンに電話しましたか。",
+   "why": "動詞の前が「する人」、後ろが「される人」。入れかえると意味が逆になります。",
+   "new": [
+    "Ken",
+    "Mary"
+   ]
+  },
+  {
+   "id": "e003",
+   "q": "The boy is helping his father. Is the father helping the boy?",
+   "a": false,
+   "level": 1,
+   "point": "語順：だれが だれを",
+   "ja": "男の子がお父さんを手伝っています。お父さんが男の子を手伝っていますか。",
+   "why": "helping の前の the boy が手伝う人です。",
+   "new": []
+  },
+  {
+   "id": "e004",
+   "q": "There are two cups on the table. Is there one cup on the table?",
+   "a": false,
+   "level": 1,
+   "point": "単数と複数",
+   "ja": "テーブルにカップが二つあります。テーブルにカップは一つありますか。",
+   "why": "cups の s と are は「二つ以上」。is と cup は「一つ」。",
+   "new": [
+    "cup"
+   ]
+  },
+  {
+   "id": "e005",
+   "q": "My sister has three dogs. Does my sister have a dog?",
+   "a": true,
+   "level": 1,
+   "point": "複数は「一つ以上」を含む",
+   "ja": "姉は犬を三匹飼っています。姉は犬を飼っていますか。",
+   "why": "Does she have a dog? は「犬を飼っているか」を聞く普通の言い方。三匹でも はい。",
+   "new": []
+  },
+  {
+   "id": "e006",
+   "q": "Tom's brother is a teacher. Is Tom a teacher?",
+   "a": false,
+   "level": 1,
+   "point": "所有の 's",
+   "ja": "トムのお兄さんは先生です。トムは先生ですか。",
+   "why": "Tom's brother は「トムのお兄さん」。先生なのはお兄さんで、トムではありません。",
+   "new": [
+    "Tom"
+   ]
+  },
+  {
+   "id": "e007",
+   "q": "Anna is taller than Ken. Is Ken taller than Anna?",
+   "a": false,
+   "level": 1,
+   "point": "比べる：than",
+   "ja": "アナはケンより背が高いです。ケンはアナより背が高いですか。",
+   "why": "A is taller than B は「AのほうがBより高い」。than の後ろが比べる相手です。",
+   "new": [
+    "Anna",
+    "Ken",
+    "taller"
+   ]
+  },
+  {
+   "id": "e008",
+   "q": "The bag is under the table. Is the bag on the table?",
+   "a": false,
+   "level": 1,
+   "point": "前置詞：under と on",
+   "ja": "かばんはテーブルの下にあります。かばんはテーブルの上にありますか。",
+   "why": "under は「下」、on は「上（にくっついて）」。",
+   "new": []
+  },
+  {
+   "id": "e009",
+   "q": "I ate breakfast before I went to school. Did I eat breakfast after school?",
+   "a": false,
+   "level": 1,
+   "point": "順番：before と after",
+   "ja": "学校に行く前に朝ごはんを食べました。放課後に朝ごはんを食べましたか。",
+   "why": "before は「〜の前に」。食べたのは学校の前です。",
+   "new": []
+  },
+  {
+   "id": "e010",
+   "q": "She gave him a book. Did he give her a book?",
+   "a": false,
+   "level": 1,
+   "point": "give 人 物：だれが だれに",
+   "ja": "彼女は彼に本をあげました。彼が彼女に本をあげましたか。",
+   "why": "She gave him a book は「彼女が → 彼に」。she と he の位置で決まります。",
+   "new": []
+  },
+  {
+   "id": "e011",
+   "q": "The dog is in the car. Is the dog outside the car?",
+   "a": false,
+   "level": 1,
+   "point": "前置詞：in と outside",
+   "ja": "犬は車の中にいます。犬は車の外にいますか。",
+   "why": "in は「中」、outside は「外」。",
+   "new": []
+  },
+  {
+   "id": "e012",
+   "q": "My father is older than my mother. Is my mother younger than my father?",
+   "a": true,
+   "level": 1,
+   "point": "比べる：反対の言い方",
+   "ja": "父は母より年上です。母は父より年下ですか。",
+   "why": "older と younger は反対なので、A older than B は B younger than A と同じ意味。",
+   "new": [
+    "younger"
+   ]
+  },
+  {
+   "id": "e013",
+   "q": "Mike is sitting between Lisa and Ben. Is Lisa sitting next to Mike?",
+   "a": true,
+   "level": 1,
+   "point": "前置詞：between",
+   "ja": "マイクはリサとベンの間に座っています。リサはマイクの隣に座っていますか。",
+   "why": "between A and B は「AとBの間」。間にいるなら、AもBも隣です。",
+   "new": [
+    "Mike",
+    "Lisa",
+    "Ben"
+   ]
+  },
+  {
+   "id": "e014",
+   "q": "The children are playing in the park. Is one child playing in the park?",
+   "a": false,
+   "level": 1,
+   "point": "単数と複数：children",
+   "ja": "子どもたちが公園で遊んでいます。子ども一人が公園で遊んでいますか。",
+   "why": "children は child の複数形。s がなくても「二人以上」です。",
+   "new": []
+  },
+  {
+   "id": "e015",
+   "q": "I put the keys in my bag. Are the keys in my bag?",
+   "a": true,
+   "level": 1,
+   "point": "put：置いた場所",
+   "ja": "鍵をかばんに入れました。鍵はかばんの中にありますか。",
+   "why": "put は過去も put。in my bag に入れたので、いまもかばんの中。",
+   "new": []
+  },
+  {
+   "id": "e016",
+   "q": "The dog was bitten by the cat. Did the dog bite the cat?",
+   "a": false,
+   "level": 2,
+   "point": "受け身：by の後ろがする人",
+   "ja": "犬はネコにかまれました。犬がネコをかみましたか。",
+   "why": "was bitten by the cat は「ネコに かまれた」。かんだのは by の後ろのネコです。",
+   "new": [
+    "bitten",
+    "bite"
+   ]
+  },
+  {
+   "id": "e017",
+   "q": "The window was broken by Ken. Did Ken break the window?",
+   "a": true,
+   "level": 2,
+   "point": "受け身：by の後ろがする人",
+   "ja": "窓はケンに割られました。ケンが窓を割りましたか。",
+   "why": "was broken by Ken は「ケンによって割られた」。割ったのはケン。",
+   "new": [
+    "Ken"
+   ]
+  },
+  {
+   "id": "e018",
+   "q": "The man who called my sister is a doctor. Is my sister a doctor?",
+   "a": false,
+   "level": 2,
+   "point": "名詞の後ろから説明する who",
+   "ja": "妹に電話してきた男性は医者です。妹は医者ですか。",
+   "why": "who called my sister は the man の説明。is a doctor の主語は the man です。",
+   "new": []
+  },
+  {
+   "id": "e019",
+   "q": "The book that I bought yesterday is red. Did I buy a red book?",
+   "a": true,
+   "level": 2,
+   "point": "名詞の後ろから説明する that",
+   "ja": "昨日買った本は赤いです。私は赤い本を買いましたか。",
+   "why": "that I bought yesterday は the book の説明。その本が赤い。",
+   "new": []
+  },
+  {
+   "id": "e020",
+   "q": "I have lived in Tokyo for ten years. Do I live in Tokyo now?",
+   "a": true,
+   "level": 2,
+   "point": "現在完了：have lived = 今も続いている",
+   "ja": "東京に十年住んでいます。いま東京に住んでいますか。",
+   "why": "have lived ... for ten years は「十年前から今まで」。今も住んでいます。",
+   "new": [
+    "Tokyo"
+   ]
+  },
+  {
+   "id": "e021",
+   "q": "I lived in Tokyo for ten years. Was I in Tokyo for ten years?",
+   "a": true,
+   "level": 2,
+   "point": "過去形：lived",
+   "ja": "東京に十年住んでいました。東京に十年いましたか。",
+   "why": "lived は過去。十年いたことは同じです（今どうかはこの文からは分かりません）。",
+   "new": [
+    "Tokyo"
+   ]
+  },
+  {
+   "id": "e022",
+   "q": "Mary used to play the piano. Does Mary play the piano now?",
+   "a": false,
+   "level": 2,
+   "point": "used to：前はしていた（今はしない）",
+   "ja": "メアリーは以前ピアノを弾いていました。メアリーは今ピアノを弾きますか。",
+   "why": "used to は「前はしていた」。ふつう「今はもうしない」という意味になります。",
+   "new": [
+    "Mary"
+   ]
+  },
+  {
+   "id": "e023",
+   "q": "Ken has already eaten lunch. Is Ken going to eat lunch now?",
+   "a": false,
+   "level": 2,
+   "point": "already：もう済んだ",
+   "ja": "ケンはもう昼ごはんを食べました。ケンはこれから昼ごはんを食べますか。",
+   "why": "has already eaten は「もう食べ終わった」。",
+   "new": [
+    "Ken"
+   ]
+  },
+  {
+   "id": "e024",
+   "q": "I was cooking when the phone rang. Did the phone ring while I was cooking?",
+   "a": true,
+   "level": 2,
+   "point": "was ...ing と when",
+   "ja": "電話が鳴ったとき、料理をしていました。料理の途中で電話が鳴りましたか。",
+   "why": "was cooking は「している途中」。その途中に when の出来事が起きました。",
+   "new": [
+    "rang",
+    "ring"
+   ]
+  },
+  {
+   "id": "e025",
+   "q": "My mother made me clean my room. Did I clean my room?",
+   "a": true,
+   "level": 2,
+   "point": "make 人 do：させる",
+   "ja": "母は私に部屋を掃除させました。私は部屋を掃除しましたか。",
+   "why": "made me clean は「私に掃除させた」。掃除したのは me（私）です。",
+   "new": []
+  },
+  {
+   "id": "e026",
+   "q": "Tom asked Lisa to open the door. Did Tom ask Lisa something?",
+   "a": true,
+   "level": 2,
+   "point": "ask 人 to do：頼む",
+   "ja": "トムはリサにドアを開けるように頼みました。トムはリサに何か頼みましたか。",
+   "why": "ask A to do は「Aに〜するよう頼む」。頼んだのはトム。",
+   "new": [
+    "Tom",
+    "Lisa"
+   ]
+  },
+  {
+   "id": "e027",
+   "q": "Tom asked Lisa to open the door. Did Tom open the door?",
+   "a": false,
+   "level": 2,
+   "point": "ask 人 to do：する人はだれ",
+   "ja": "トムはリサにドアを開けるように頼みました。トムがドアを開けましたか。",
+   "why": "to open の前の Lisa が開ける人。トムは頼んだだけです。",
+   "new": [
+    "Tom",
+    "Lisa"
+   ]
+  },
+  {
+   "id": "e028",
+   "q": "This box is too heavy for me to carry. Can I carry this box?",
+   "a": false,
+   "level": 2,
+   "point": "too ... to：〜すぎて…できない",
+   "ja": "この箱は重すぎて私には運べません。私はこの箱を運べますか。",
+   "why": "too heavy to carry は「重すぎて運べない」。",
+   "new": []
+  },
+  {
+   "id": "e029",
+   "q": "She speaks English and French. Does she speak two languages?",
+   "a": true,
+   "level": 2,
+   "point": "and：両方",
+   "ja": "彼女は英語とフランス語を話します。彼女は二つの言語を話しますか。",
+   "why": "English and French で二つ。",
+   "new": [
+    "French"
+   ]
+  },
+  {
+   "id": "e030",
+   "q": "Only Ken came to the party. Did Lisa come to the party?",
+   "a": false,
+   "level": 2,
+   "point": "only：〜だけ",
+   "ja": "パーティーに来たのはケンだけでした。リサはパーティーに来ましたか。",
+   "why": "Only Ken は「ケンだけ」。ほかの人は来ていません。",
+   "new": [
+    "Ken",
+    "Lisa"
+   ]
+  },
+  {
+   "id": "e031",
+   "q": "I will meet him tomorrow. Have I met him today?",
+   "a": false,
+   "level": 2,
+   "point": "未来：will",
+   "ja": "明日彼に会います。今日彼に会いましたか。",
+   "why": "will meet ... tomorrow は「明日会う」。まだ会っていません。",
+   "new": []
+  },
+  {
+   "id": "e032",
+   "q": "The movie was so boring that I fell asleep. Did I sleep during the movie?",
+   "a": true,
+   "level": 2,
+   "point": "so ... that：とても〜なので…",
+   "ja": "映画がとても退屈で、寝てしまいました。映画の間に寝ましたか。",
+   "why": "so boring that I fell asleep は「退屈すぎて眠った」。",
+   "new": [
+    "boring",
+    "asleep"
+   ]
+  },
+  {
+   "id": "e033",
+   "q": "Ken is the tallest in his class. Is anyone in his class taller than Ken?",
+   "a": false,
+   "level": 2,
+   "point": "最上級：the tallest",
+   "ja": "ケンはクラスで一番背が高いです。クラスにケンより背の高い人はいますか。",
+   "why": "the tallest は「一番高い」。それより高い人はいません。",
+   "new": [
+    "Ken",
+    "tallest",
+    "taller",
+    "anyone"
+   ]
+  },
+  {
+   "id": "e034",
+   "q": "I wish I had a car. Do I have a car?",
+   "a": false,
+   "level": 3,
+   "point": "I wish + 過去形：実際は違う",
+   "ja": "車があればいいのに。私は車を持っていますか。",
+   "why": "I wish I had は「持っていたらなあ」。過去形を使うのは、実際には持っていないから。",
+   "new": []
+  },
+  {
+   "id": "e035",
+   "q": "If I were rich, I would buy a house. Am I rich?",
+   "a": false,
+   "level": 3,
+   "point": "If I were ...：仮定（実際は違う）",
+   "ja": "もしお金持ちなら、家を買うのに。私はお金持ちですか。",
+   "why": "If I were ... I would は「もし〜なら」の仮定。実際はお金持ちではありません。",
+   "new": []
+  },
+  {
+   "id": "e036",
+   "q": "If it rains tomorrow, we will stay home. Has it rained?",
+   "a": false,
+   "level": 3,
+   "point": "If + 現在形：まだ起きていない条件",
+   "ja": "明日雨なら、家にいます。もう雨は降りましたか。",
+   "why": "If it rains tomorrow は明日の条件。まだ降っていません。",
+   "new": []
+  },
+  {
+   "id": "e037",
+   "q": "Ken stopped smoking last year. Does Ken smoke now?",
+   "a": false,
+   "level": 3,
+   "point": "stop ...ing：やめる",
+   "ja": "ケンは去年タバコをやめました。ケンは今タバコを吸いますか。",
+   "why": "stopped smoking は「吸うのをやめた」。（stopped to smoke なら「吸うために立ち止まった」）",
+   "new": [
+    "Ken",
+    "smoking",
+    "smoke"
+   ]
+  },
+  {
+   "id": "e038",
+   "q": "Lisa forgot to lock the door. Did Lisa lock the door?",
+   "a": false,
+   "level": 3,
+   "point": "forget to do：するのを忘れる",
+   "ja": "リサはドアの鍵をかけ忘れました。リサはドアに鍵をかけましたか。",
+   "why": "forgot to lock は「かけるのを忘れた」＝かけていない。（forgot locking なら「かけたことを忘れた」）",
+   "new": [
+    "Lisa",
+    "forgot"
+   ]
+  },
+  {
+   "id": "e039",
+   "q": "I remember meeting her at the station. Did I meet her at the station?",
+   "a": true,
+   "level": 3,
+   "point": "remember ...ing：したことを覚えている",
+   "ja": "駅で彼女に会ったのを覚えています。私は駅で彼女に会いましたか。",
+   "why": "remember meeting は「会ったことを覚えている」。会ったのは過去の事実。",
+   "new": []
+  },
+  {
+   "id": "e040",
+   "q": "I had already left when Ken arrived. Did Ken see me leave?",
+   "a": false,
+   "level": 3,
+   "point": "過去完了：had left = それより前に",
+   "ja": "ケンが着いたとき、私はもう出ていました。ケンは私が出ていくのを見ましたか。",
+   "why": "had already left は「ケンが着く前に出ていた」。だからケンは見ていません。",
+   "new": [
+    "Ken",
+    "arrive"
+   ]
+  },
+  {
+   "id": "e041",
+   "q": "The more you practice, the better you get. Does practice help?",
+   "a": true,
+   "level": 3,
+   "point": "The more ..., the better ...",
+   "ja": "練習すればするほど上手になります。練習は役に立ちますか。",
+   "why": "the more ... the better ... は「〜するほど、もっと…」。",
+   "new": []
+  },
+  {
+   "id": "e042",
+   "q": "Mary had her hair cut yesterday. Did Mary cut her own hair?",
+   "a": false,
+   "level": 3,
+   "point": "have + 物 + 過去分詞：してもらう",
+   "ja": "メアリーは昨日髪を切ってもらいました。メアリーは自分で髪を切りましたか。",
+   "why": "had her hair cut は「（だれかに）切ってもらった」。自分で切ったのではありません。",
+   "new": [
+    "Mary"
+   ]
+  },
+  {
+   "id": "e043",
+   "q": "It was Ken who broke the cup. Did Ken break the cup?",
+   "a": true,
+   "level": 3,
+   "point": "It was A who ...：強調",
+   "ja": "カップを割ったのはケンでした。ケンがカップを割りましたか。",
+   "why": "It was Ken who ... は「〜したのはケンだ」と強める言い方。",
+   "new": [
+    "Ken"
+   ]
+  },
+  {
+   "id": "e044",
+   "q": "Hardly anyone came to the meeting. Did many people come to the meeting?",
+   "a": false,
+   "level": 3,
+   "point": "hardly：ほとんど〜ない",
+   "ja": "会議にはほとんどだれも来ませんでした。会議にたくさんの人が来ましたか。",
+   "why": "hardly anyone は「ほとんどだれも〜ない」。",
+   "new": [
+    "hardly",
+    "anyone"
+   ]
+  },
+  {
+   "id": "e045",
+   "q": "You don't have to come tomorrow. Must you come tomorrow?",
+   "a": false,
+   "level": 3,
+   "point": "don't have to：〜しなくてよい（must not とは違う）",
+   "ja": "明日は来なくていいですよ。明日来なければいけませんか。",
+   "why": "don't have to は「する必要がない」。来てもいいけれど、来なくてもいい。（must not は「してはいけない」）",
+   "new": []
+  }
+ ]
+}
